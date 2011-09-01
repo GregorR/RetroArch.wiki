@@ -19,9 +19,9 @@ OSX binaries might be available on the forums, but you are expected to build it 
 Ubuntu users should be able to use builds from [Hunterk's PPA](https://launchpad.net/~hunter-kaller/+archive/ppa).
 
 ### How do I build from source?
-Linux/BSD: [[Compilation guide (Linux)]]
-Windows: [[Compilation guide (Windows)]]
-OS X: [[Compilation guide (OS X)]] 
+Linux/BSD: [[Compilation guide (Linux)]]<br/>
+Windows: [[Compilation guide (Windows)]]<br/>
+OS X: [[Compilation guide (OS X)]]<br/>
 
 ### Which rom types are supported?
 SSNES supports uncompressed roms. Be it headered or not. If you have a rom with extension ".sfc" or ".smc", it should work. SSNES does not support compressed roms directly, but there are various scripts out there which will do this automatically for you :)
