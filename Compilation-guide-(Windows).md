@@ -11,9 +11,10 @@ Now we need to download the library pack, and extract it into the top directory 
 https://github.com/downloads/Themaister/SSNES/SSNES-win32-libs.zip (32-bit)<br/>
 https://github.com/downloads/Themaister/SSNES/SSNES-win64-libs.zip (64-bit)<br/>
 
-Note that you might have to install dsound.h and dinput.h DirectX headers in a place where MinGW can see them. This is typically C:/MinGW/include or something like that.
+Note that you might have to install `dsound.h` and `dinput.h` DirectX headers in a place where MinGW can see them. This is typically `C:/MinGW/include` or something like that.
 
 Now build:
+
     mingw32-make -f Makefile.win # If your compiler isn't called gcc/g++, you can set the proper compiler name with CC= and CXX=, standard Unix fare.
 
 ### Building GUI
@@ -23,11 +24,11 @@ Since the command-line isn't very comfortable on Windows, you will most likely w
     cd SSNES-Phoenix
     mingw32-make -f Makefile.win32 # Will work for 64-bit as well :)
 
-Then you can move the ssnes-phoenix.exe into the folder you built SSNES to make your life easier :)
+Then you can move the `ssnes-phoenix.exe` into the folder you built SSNES to make your life easier :)
 
 ## Building on Linux with MinGW cross chain
-Building with a cross chain on Linux is probably the most convenient option. You should have unzip and wget installed for maximum laziness! :D
-You might need to install DirectX headers (dinput.h, dsound.h) properly.
+Building with a cross chain on Linux is probably the most convenient option. You should have `unzip` and `wget` installed for maximum laziness! :D
+You might need to install DirectX headers (`dinput.h`, `dsound.h`) properly.
 
     git clone git://github.com/Themaister/SSNES.git
     cd SSNES
