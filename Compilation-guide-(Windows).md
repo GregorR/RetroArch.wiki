@@ -15,7 +15,7 @@ Note that you might have to install `dsound.h` and `dinput.h` DirectX headers in
 
 Now build:
 
-    mingw32-make -f Makefile.win # If your compiler isn't called gcc/g++, you can set the proper compiler name with CC= and CXX=, standard Unix fare.
+    mingw32-make -f Makefile.win # If your compiler isn't called gcc/g++, you can set the proper compiler name with CC= and CXX=, standard Unix fare. You might also need to set WINDRES= if needed.
 
 ### Building GUI
 Since the command-line isn't very comfortable on Windows, you will most likely want SSNES-Phoenix unless you're planning to launch via XBMC or something like that.
@@ -40,7 +40,7 @@ Nothing unexpected here:
 
     git clone git://github.com/Themaister/SSNES-Phoenix.git
     cd SSNES-Phoenix
-    make -f Makefile.win32 CC=i486-mingw32-gcc CXX=i486-mingw32-g++ # Will work for 64-bit as well :)
+    make -f Makefile.win32 CC=i486-mingw32-gcc CXX=i486-mingw32-g++ WINDRES=i486-mingw32-windres # Will work for 64-bit as well :)
 
 ### Distributing readily usable .zip packages. 
 If you want to make distribution builds you can use the ssnes-mingw-build.sh script included in the top directory.
