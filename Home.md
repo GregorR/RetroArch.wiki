@@ -1,1 +1,3 @@
 Welcome to the SSNES wiki!
+
+Here you can find information about SSNES, FAQs, compilation guides, etc ...
