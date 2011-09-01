@@ -43,7 +43,7 @@ Nothing unexpected here:
     make -f Makefile.win32 CC=i486-mingw32-gcc CXX=i486-mingw32-g++ WINDRES=i486-mingw32-windres # Will work for 64-bit as well :)
 
 ### Distributing readily usable .zip packages. 
-If you want to make distribution builds you can use the ssnes-mingw-build.sh script included in the top directory.
+If you want to make distribution builds you can use the `ssnes-mingw-build.sh` script included in the top directory.
 It will checkout the latest sources, download libraries, and build distributable .zip files for both 32-bit and 64-bit in "slim" and "full" variants as found in the downloads section. It will also include the GUI:
 
     NOBUILD_64BIT=1 MINGW32_BASE=i486-mingw32 ./ssnes-mingw-build.sh # Build for just 32-bit.
