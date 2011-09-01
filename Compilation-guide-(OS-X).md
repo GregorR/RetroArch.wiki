@@ -7,8 +7,8 @@ libsdl 1.2 (1.3 devel will not work)<br/>
 git-core - To pull the sources :D<br/>
 
 ### Optional dependencies
-libxml2 - XML shaders and cheat support
-freetype - TTF font rendering
+libxml2 - XML shaders and cheat support<br/>
+freetype - TTF font rendering<br/>
 
 ### Building libsnes
 By default XCode ships with GCC 4.2.1 as latest available compiler. This cannot build bSNES libsnes directly, so if you haven't installed GCC 4.5 or better with MacPorts, you have to use the libsnes C++98 repo, instructions here will assume you will use the C++98 port:
