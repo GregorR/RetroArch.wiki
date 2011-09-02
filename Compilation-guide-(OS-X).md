@@ -33,6 +33,7 @@ You'll also need to install `qt4-mac` from MacPorts. Qt could also be downloaded
 
     git clone git://github.com/Themaister/SSNES-Phoenix.git
     cd SSNES-Phoenix
-    make
+    make # If you downloaded Qt from their homepage.
+    make MACPORTS_QT=1 # If you built Qt from MacPorts.
 
 You should now have an SSNES-Phoenix.app which should work. Enjoy! :)
