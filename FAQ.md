@@ -43,7 +43,14 @@ You can either report issues in the [issues](https://github.com/Themaister/SSNES
 ---
 ## Windows specific
 
-### I downloaded SSNES Windows binaries, and there are two programs here, what's the deal?
+### Where do I download latest SSNES binaries for Windows?
+Latest releases will be found in the [release thread](http://board.byuu.org/viewtopic.php?f=17&t=1554&start=150).
+
+### I see 'Slim' and 'Full' builds. What is the difference?
+Full builds support every feature that SSNES has implemented. This means shaders, FFmpeg, Python, etc. Since the *.dll footprint of all this is considerable, there is a redist you have to download (just once).
+Slim builds have stripped down dependencies, and do not need a redist. This however, means that only features that do not need external *.dlls will work.
+
+### So I downloaded SSNES Windows binaries, and there are two programs here, what's the deal?
 SSNES and [SSNES-Phoenix](https://github.com/Themaister/SSNES-Phoenix) are two separate projects, both found here on GitHub. While SSNES is a command-line application, SSNES-Phoenix is a GUI which allows you to configure SSNES and launch games from a comfortable GUI environment. It is fully possible to use your own launching methods which is very suitable for i.e. HTPC setups.
 
 ### I downloaded Windows binaries, and it tells me some *.dll file is missing, what do I do?
