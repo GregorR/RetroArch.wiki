@@ -50,7 +50,7 @@ Latest releases will be found in the [release thread](http://board.byuu.org/view
 Full builds support every feature that SSNES has implemented. This means shaders, FFmpeg, Python, etc. Since the *.dll footprint of all this is considerable, there is a redist you have to download (just once).
 Slim builds have stripped down dependencies, and do not need a redist. This however, means that only features that do not need external *.dlls will work.
 
-To be more precise, the features you get from full build are as follows:
+To be more precise, the features you get from full build are as follows:<br/>
 * XML shaders and cheat loading<br/>
 * FreeType On-screen-display fonts<br/>
 * RSound<br/>
