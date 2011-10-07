@@ -50,7 +50,7 @@ SSNES and [SSNES-Phoenix](https://github.com/Themaister/SSNES-Phoenix) are two s
 If you downloaded the full build, you also need the library redist, similar to a DirectX redist or something.
 It only needs to be downloaded once. Extract every *.dll from the respective zip below into the SSNES directory.
 
-32-bit: [Redist](https://github.com/downloads/Themaister/SSNES/SSNES-win32-libs.zip)
+32-bit: [Redist](https://github.com/downloads/Themaister/SSNES/SSNES-win32-libs.zip)<br/>
 64-bit: [Redist](https://github.com/downloads/Themaister/SSNES/SSNES-win64-libs.zip)
 
 ### I tried launching SSNES in Windows with a different program but there's an annoying command line window there. Any way to remove it?
