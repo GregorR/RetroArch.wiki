@@ -46,6 +46,13 @@ You can either report issues in the [issues](https://github.com/Themaister/SSNES
 ### I downloaded SSNES Windows binaries, and there are two programs here, what's the deal?
 SSNES and [SSNES-Phoenix](https://github.com/Themaister/SSNES-Phoenix) are two separate projects, both found here on GitHub. While SSNES is a command-line application, SSNES-Phoenix is a GUI which allows you to configure SSNES and launch games from a comfortable GUI environment. It is fully possible to use your own launching methods which is very suitable for i.e. HTPC setups.
 
+### I downloaded Windows binaries, and it tells me some *.dll file is missing, what do I do?
+If you downloaded the full build, you also need the library redist, similar to a DirectX redist or something.
+It only needs to be downloaded once. Extract every *.dll from the respective zip below into the SSNES directory.
+
+32-bit: [Redist](https://github.com/downloads/Themaister/SSNES/SSNES-win32-libs.zip)
+64-bit: [Redist](https://github.com/downloads/Themaister/SSNES/SSNES-win64-libs.zip)
+
 ### I tried launching SSNES in Windows with a different program but there's an annoying command line window there. Any way to remove it?
 You can pass the -D flag to SSNES which will terminate the console window if you launch it outside cmd.exe (from a shortcut or something like that).
 
