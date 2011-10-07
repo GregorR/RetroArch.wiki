@@ -51,13 +51,13 @@ Full builds support every feature that SSNES has implemented. This means shaders
 Slim builds have stripped down dependencies, and do not need a redist. This however, means that only features that do not need external *.dlls will work.
 
 To be more precise, the features you get from full build are as follows:
-* XML shaders and cheat loading
-* FreeType On-screen-display fonts
-* RSound
-* Multi-pass shading
-* Cg shaders
-* Python scripting
-* FFmpeg recording
+* XML shaders and cheat loading<br/>
+* FreeType On-screen-display fonts<br/>
+* RSound<br/>
+* Multi-pass shading<br/>
+* Cg shaders<br/>
+* Python scripting<br/>
+* FFmpeg recording<br/>
 
 If you do not need any of these features, slim build is for you.
 
