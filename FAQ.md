@@ -5,6 +5,8 @@ Here's a collection of Frequently Answered Questions.
 ### What is SSNES?
 SSNES is a frontend for libsnes, an API which exposes the functionality of a SNES emulator. libsnes started with the SNES emulator bSNES, but there is also a libsnes implementation for SNES9x, which means SSNES is emulator agnostic. SSNES builds around the emulator core to provide a full emulator.
 
+SSNES itself is command-line driven, and relies on a graphical frontend, SSNES-Phoenix, to deliver a GUI. Thus, SSNES is suitable for HTPC setups.
+
 Some cool features to mention are frame-by-frame rewind (Braid-style), multi-pass GPU shaders, FFmpeg on-the-fly raw video recording and netplay. All these features will work independently of the SNES implementation used.
 
 ### Which platforms are SSNES available for?
@@ -26,7 +28,7 @@ Windows: [[Compilation guide (Windows)]]<br/>
 OS X: [[Compilation guide (OS X)]]<br/>
 
 ### Which rom types are supported?
-SSNES supports uncompressed roms. Be it headered or not. If you have a rom with extension ".sfc" or ".smc", it should work. SSNES does not support compressed roms directly, but there are various scripts out there which will do this automatically for you :)
+SSNES supports uncompressed roms. Be it headered or not. If you have a rom with extension ".sfc" or ".smc", it should work. SSNES does not support compressed roms directly, but there are various scripts out there which will do this automatically for you :) [Here](http://board.byuu.org/viewtopic.php?f=17&t=1941) is one such script.
 
 ### Does SSNES support patching formats?
 SSNES currently supports UPS and BPS patching formats. Various scripts also support things like IPS.
