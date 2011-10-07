@@ -3,7 +3,7 @@ Compilation on OS X is mostly MacPorts based. Dependencies can be build from Mac
 ### Dependencies
 MacPorts installed<br/>
 pkgconfig<br/>
-libsdl 1.2 (1.3 devel will not work)<br/>
+libsdl 1.2 (1.3 devel might work, but is not advised)<br/>
 git-core - To pull the sources :D<br/>
 
 ### Optional dependencies
