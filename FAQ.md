@@ -50,6 +50,17 @@ Latest releases will be found in the [release thread](http://board.byuu.org/view
 Full builds support every feature that SSNES has implemented. This means shaders, FFmpeg, Python, etc. Since the *.dll footprint of all this is considerable, there is a redist you have to download (just once).
 Slim builds have stripped down dependencies, and do not need a redist. This however, means that only features that do not need external *.dlls will work.
 
+To be more precise, the features you get from full build are as follows:
+* XML shaders and cheat loading
+* FreeType On-screen-display fonts
+* RSound
+* Multi-pass shading
+* Cg shaders
+* Python scripting
+* FFmpeg recording
+
+If you do not need any of these features, slim build is for you.
+
 ### So I downloaded SSNES Windows binaries, and there are two programs here, what's the deal?
 SSNES and [SSNES-Phoenix](https://github.com/Themaister/SSNES-Phoenix) are two separate projects, both found here on GitHub. While SSNES is a command-line application, SSNES-Phoenix is a GUI which allows you to configure SSNES and launch games from a comfortable GUI environment. It is fully possible to use your own launching methods which is very suitable for i.e. HTPC setups.
 
