@@ -11,6 +11,9 @@ OSX 10.6 deprecated some calls used by SDL, and was removed in 10.7, causing ful
 If you are on 10.7 you should build SDL from latest mercurial checkout, which has a fix for this.
 MacPorts are not currently building with the important patch applied, so, if regular MacPorts SDL fails for you, this should do the trick:
 
+    ### If you have not installed mercurial/Hg yet.
+    sudo port install mercurial
+    ###
     hg clone -u SDL-1.2 http://hg.libsdl.org/SDL SDL-1.2
     cd SDL-1.2
     ./autogen.sh
