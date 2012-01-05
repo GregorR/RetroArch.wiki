@@ -6,6 +6,20 @@ pkgconfig<br/>
 libsdl 1.2 (1.3 devel might work, but is not advised)<br/>
 git-core - To pull the sources :D<br/>
 
+### Important note for OSX 10.7+ (Lion) users
+OSX 10.6 deprecated some calls used by SDL, and was removed in 10.7, causing fullscreen modes to fail.
+If you are on 10.7 you should build SDL from latest mercurial checkout, which has a fix for this.
+MacPorts are not currently building with the important patch applied, so, if regular MacPorts SDL fails for you, this should do the trick:
+
+    hg clone -u SDL-1.2 http://hg.libsdl.org/SDL SDL-1.2
+    cd SDL-1.2
+    ./autogen.sh
+    ./configure --prefix=/opt/local
+    make
+    sudo make install
+
+As this conflicts with the installed MacPorts SDL, it is recommended to disable updates for SDL if possible (unless new updates have fixes applied :D).    
+
 ### Optional dependencies
 libxml2 - XML shaders and cheat support<br/>
 freetype - TTF font rendering<br/>
