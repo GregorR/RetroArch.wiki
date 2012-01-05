@@ -36,6 +36,8 @@ SSNES currently supports UPS and BPS patching formats. Various scripts also supp
 ### Does SSNES support video filters like HQ2x, 2xSaI, etc?
 Filters are not built into SSNES, but it supports filter plugins which you can load into SSNES.
 The filter plugins are the same as used in bSNES (*.filter).
+Do note that SSNES only supports the older filter from bSNES v082 and older (15-bit -> 32-bit filters).
+Using newer filters will most likely crash SSNES due to the lack of means to verify if a filter is compatible.
 
 ### I have a bug to report! Where can I report it?
 You can either report issues in the [issues](https://github.com/Themaister/SSNES/issues) section, or create a thread on the [forum](http://board.byuu.org/viewforum.php?f=17).
