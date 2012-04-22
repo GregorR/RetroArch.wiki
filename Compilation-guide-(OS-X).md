@@ -13,19 +13,14 @@ On OSX 10.7+, SDL 1.2.15 or newer (1.3) is required. 1.2.14 or older will fail t
 libxml2 - XML shaders and cheat support<br/>
 freetype - TTF font rendering<br/>
 
-### Building libsnes
-By default XCode ships with GCC 4.2.1 as latest available compiler. This cannot build bSNES libsnes directly, so if you haven't installed GCC 4.5 or better with MacPorts, you have to use the libsnes C++98 repo, instructions here will assume you will use the C++98 port:
+### Building libretro implementation
+By default, RetroArch does not include a libretro implementation. Refer to an implementation how to build a .dylib from it.
 
-    git clone git://github.com/Themaister/libsnes.git
-    cd libsnes
-    make profile=performance prefix=/opt/local # You can use compatibility or accuracy if desired.
-    sudo make install prefix=/opt/local
-
-### Building SSNES
+### Building RetroArch
 Standard Unix fare now that the dependencies are in place:
 
-    git clone git://github.com/Themaister/SSNES.git
-    cd SSNES
+    git clone git://github.com/Themaister/RetroArch.git
+    cd RetroArch
     ./configure --prefix=/opt/local # Script will autodetect features. Refer to --help if you want to override anything.
     make
     sudo make install
@@ -34,9 +29,9 @@ Standard Unix fare now that the dependencies are in place:
 If you want to build the GUI, GCC 4.5 or more recent is required, so I hope you have a powerful CPU! :D
 You'll also need to install `qt4-mac` from MacPorts. Qt could also be downloaded directly from their home pages and installed that way.
 
-    git clone git://github.com/Themaister/SSNES-Phoenix.git
-    cd SSNES-Phoenix
+    git clone git://github.com/Themaister/RetroArch-Phoenix.git
+    cd RetroArch-Phoenix
     make # If you downloaded Qt from their homepage.
     make MACPORTS_QT=1 # If you built Qt from MacPorts.
 
-You should now have an SSNES-Phoenix.app which should work. Enjoy! :)
+You should now have an RetroArch-Phoenix.app which should work. Enjoy! :)
