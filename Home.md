@@ -1,6 +1,6 @@
-Welcome to the SSNES wiki!
+Welcome to the RetroArch wiki!
 
-Here you can find information about SSNES, FAQs, compilation guides, etc ...
+Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 
 [[FAQ]]<br/>
 [[Compilation guide (Linux)]]<br/>
