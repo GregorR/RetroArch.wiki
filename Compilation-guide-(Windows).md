@@ -28,6 +28,9 @@ Since the command-line isn't very comfortable on Windows, you will most likely w
 
 Then you can move the `retroarch-phoenix.exe` into the folder you built RetroArch to make your life easier :)
 
+### Building libretro implementation
+RetroArch does not include a libretro implementation by default. Refer to a libretro implementation how to build the DLL.
+
 ## Building on Linux with MinGW cross chain
 Building with a cross chain on Linux is probably the most convenient option. You should have `unzip` and `wget` installed for maximum laziness! :D
 You might need to install DirectX headers (`dinput.h`, `dsound.h`) properly.
