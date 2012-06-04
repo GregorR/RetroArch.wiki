@@ -16,9 +16,9 @@ Some other libraries can be built support for as well, please refer to `./config
 
 ### Building libretro cores
 You should at least build one libretro implementation so RetroArch can do stuff.
-There is a [super-project](https://github.com/Themaister/libretro-super) that is designed to easily build every libretro port out there. To build every core:
+There is a [super-project](https://github.com/libretro/libretro-super) that is designed to easily build every libretro port out there. To build every core:
 
-    git clone git://github.com/Themaister/libretro-super.git
+    git clone git://github.com/libretro/libretro-super.git
     cd libretro-super
     sh libretro-fetch.sh
     sh libretro-build.sh
