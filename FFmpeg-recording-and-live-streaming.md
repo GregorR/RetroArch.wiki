@@ -26,6 +26,7 @@ By default (not providing an encoding config), lossless coding is used. This mea
 ## Lossy and flexible coding config
 By adding the `--recordconfig <config>` parameter, you have more control over encoding.
 The recognized config options are:
+
     vcodec = <codec> # Same as -vcodec
     acodec = <codec> # Same as -acodec
     format = <format> # Muxer format to use. E.g. mkv, flv or mp4. This is normally inferred, but must be set when using extensionless formats like RTMP (streaming).
