@@ -44,7 +44,7 @@ The recognized config options are:
 ## Live streaming
 
 RetroArch can live stream to RTMP services like [twitch](http://www.twitch.tv/).
-To live stream there. Create a config that is tailored for twitch. Example:
+To live stream there, create a config that is tailored for twitch. Example:
 
     vcodec = libx264
     acodec = libmp3lame
