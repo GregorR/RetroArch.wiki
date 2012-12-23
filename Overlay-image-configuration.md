@@ -22,6 +22,7 @@ The config file describes:
 ### Overlay images
 
 First we configure how many overlays we use, and where they can be found.
+
     overlays = 2
     overlay0_overlay = overlay_img0.png
     overlay1_overlay = overlay_img1.png
