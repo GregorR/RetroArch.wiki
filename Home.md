@@ -7,4 +7,4 @@ Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 [[Compilation guide (Windows)]]<br/>
 [[Compilation guide (OS X)]]<br/>
 [[FFmpeg recording and live streaming]]<br/>
-[[Overlay-image-configuration]]<br/>
+[[Overlay image configuration]]<br/>
