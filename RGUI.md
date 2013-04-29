@@ -94,7 +94,8 @@ Shaders are user-supplied, and therefore not shipped with RetroArch on PC.
 We maintain a fairly large repository of various shaders in [common-shaders](https://github.com/libretro/common-shaders). You can download a .zip of the repo on Github.
 
 #### Important Notice on XML shaders
-While RetroArch supports XML shaders in .shader format, they are deprecated as of 0.9.9-wip1.
+While RetroArch supports XML shaders in .shader format, they are deprecated as of 0.9.9-wip1. They will still be supported as before (in `video_shader`), but they are considered second class citizen now.
+
 RGUI does not support mixing and matching with XML shaders as they don't fit well into a mixing and matching scenario. Cg shaders (.cg), and straight GLSL formats (.glsl) are supported. Their multi-pass preset variants (.cgp for Cg, .glslp for GLSL) are also supported.
 
 #### Applying shaders
