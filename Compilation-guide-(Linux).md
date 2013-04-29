@@ -1,8 +1,7 @@
 Compilation on Linux and BSD does not have many surprises, as its foundation is Unix-based.
 
 ### Dependencies
-SDL<br/>
-at least one libretro implementation<br/>
+At least one libretro implementation<br/>
 pkgconfig<br/>
 Working OpenGL headers (should be included by default, but you might need to install libgl/mesa development packages)<br/>
 
