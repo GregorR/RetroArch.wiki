@@ -53,10 +53,34 @@ Regular input binds will apply, and binds here are defined in terms of the Retro
 - Left/Right D-pad (Default PC: Left/Right keys): Toggle settings, or browse several items at once in file browser.
 
 ### Starting a game
-TODO
+To load a game you need a libretro core to use, and a ROM.
+Selecting `Core` from top menu, you can browse for a libretro implementation.
+Where the browser starts depends on your `libretro_path` config.
+If blank, it will start in root (tedious to browse). If `libretro_path` is a directory,
+RGUI will use that as top folder. If `libretro_path` is a full path, it will start in the folder where the file is.
+
+Libretro cores are dynamic libraries (dll/so/dylib), and must be built or downloaded from somewhere else.
+On Windows, cores for x86 and x86_64 can be downloaded from RetroArch-Phoenix's updater.
+If you want to build from source, or have a look at what's available, see [Libretro organization](https://github.com/libretro/). In particular, check out [libretro-super](https://github.com/libretro/libretro-super).
+
+After loading a libretro core, you will see the name and version of the core in lower part of screen.
+You can then browse for a ROM with `Load Game`. To control where RGUI starts to browse for roms, set `rgui_browser_directory` in config. If not set, it'll start in root.
+
+The browser will filter out extensions for the last core set in `Core`, and use that core when a ROM is loaded. If `libretro_path` in config is set with a full path to a core, this core is automatically selected once RGUI boots up (but you can still change the core afterwards).
 
 ### Loading game from history
-TODO
+As ROMs are loaded, ROM and libretro core combination are saved to history.
+To load these recently loaded games, use `Load Game (History)`.
+
+The history is saved to a file in same directory as RetroArch config file. If no config file was loaded in startup, history will not be saved or loaded, and will not exist in the main menu.
+
+The format of this history file is a simple plaintext file with format:
+
+    rom-path1;libretro-core-path1;core-name1
+    rom-path2;libretro-core-path2;core-name2
+    ...
+
+![History](rgui/history.png)
 
 ### Configuring shaders
 TODO
