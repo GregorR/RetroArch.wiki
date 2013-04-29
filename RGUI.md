@@ -48,12 +48,12 @@ Menu toggle button can be mapped to joypad as well, see option `input_menu_toggl
 RGUI is controlled like any other libretro core.
 Regular input binds will apply, and binds here are defined in terms of the RetroPad, RetroArch's joypad abstraction.
 
-- A button (Default PC: X): Accept/OK
-- B button (Default PC: Z): Back/Cancel
-- Start (Default PC: Return): Go to main settings menu
-- Select (Default PC: Right shift): Set a setting to default
-- Up/Down D-pad (Default PC: Up/Down keys): Browse settings/files
-- Left/Right D-pad (Default PC: Left/Right keys): Toggle settings, or browse several items at once in file browser.
+- **A button** (Default PC: X): Accept/OK
+- **B button** (Default PC: Z): Back/Cancel
+- **Start** (Default PC: Return): Go to main settings menu
+- **Select** (Default PC: Right shift): Set a setting to default
+- **Up/Down D-pad** (Default PC: Up/Down keys): Browse settings/files
+- **Left/Right D-pad** (Default PC: Left/Right keys): Toggle settings, or browse several items at once in file browser.
 
 ### Starting a game
 To load a game you need a libretro core to use, and a ROM.
