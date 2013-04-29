@@ -3,8 +3,7 @@
 RGUI is a simple built-in GUI for RetroArch. It is designed to allow
 the console experience, where everything is controlled from a joypad.
 It focuses on being useful, and not particularily flashy.
-It was introduced in 0.9.9-wip1 on PC platforms.
-It is also present on mobile platforms where RetroArch is supported.
+It was originally introduced in the Wii port of RetroArch. It has been refitted to serve as the default UI in RetroArch and is now present on Wii, PC and mobile ports.
 
 From command-line, RetroArch has a simple lifecycle, you start up a game and exit. Starting a new game, you would need to start RetroArch again.
 RGUI adds a layer on top of this model.
