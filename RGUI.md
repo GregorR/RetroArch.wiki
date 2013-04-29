@@ -2,7 +2,7 @@
 
 RGUI is a simple built-in GUI for RetroArch. It is designed to allow
 the console experience, where everything is controlled from a joypad.
-It focuses on being useful, and particularily flashy.
+It focuses on being useful, and not particularily flashy.
 It was introduced in 0.9.9-wip1 on PC platforms.
 It is also present on mobile platforms where RetroArch is supported.
 
@@ -11,7 +11,7 @@ RGUI adds a layer on top of this model.
 
 ### Features
 
-![Alt RGUI startup screen](/rgui/rgui.png)
+![RGUI startup screen](/rgui/rgui.png)
 
 While RGUI cannot configure absolutely everything,
 it can do the most common things you would want to do while using RetroArch.
