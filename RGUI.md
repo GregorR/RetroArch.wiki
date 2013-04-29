@@ -5,6 +5,9 @@ the console experience, where everything is controlled from a joypad.
 It focuses on being useful, and not particularily flashy.
 It was originally introduced in the Wii port of RetroArch. It has been refitted to serve as the default UI in RetroArch and is now present on Wii, PC and mobile ports.
 
+RGUI is currently only supported on hardware accelerated video drivers (OpenGL / D3D9).
+Trying to use RGUI with SDL or XVideo drivers will probably crash, or show you a black screen.
+
 From command-line, RetroArch has a simple lifecycle, you start up a game and exit. Starting a new game, you would need to start RetroArch again.
 RGUI adds a layer on top of this model.
 
@@ -95,7 +98,19 @@ While RetroArch supports XML shaders in .shader format, they are deprecated as o
 RGUI does not support mixing and matching with XML shaders as they don't fit well into a mixing and matching scenario. Cg shaders (.cg), and straight GLSL formats (.glsl) are supported. Their multi-pass preset variants (.cgp for Cg, .glslp for GLSL) are also supported.
 
 #### Applying shaders
-Shader settings can be found in `Video Options`.
+Shader settings can be found in `Video Options`. The fundamental options are:
+
+- Apply Shader Changes - After changing shader settings, use this to apply changes. Changing shader settings is a somewhat expensive operation so it has to be done explicitly.
+- Default Filter - Choose hardware filter to use if a shader pass is not explicitly defined.
+- Load Shader Preset - Load a Cg/GLSL preset directly. Currently, the settings inside the preset isn't reflected in RGUI as shader presets support far more features than the settings described below. This behavior could potentially change in the future ...
+- Shader Passes - Number of shader passes to use. If you set this to 0, and use Apply Shader Changes, you use a "blank" shader. The Default Filter option will affect the stretching filter.
+
+For every shader pass you can configure:
+- Shader #N: Path to shader. All shaders must be of the same type (i.e. .cg or .glsl). Set `video_shader_dir` in config to set where browser starts to look for shaders.
+- Shader #N Filter: Hardware filter. If unspecified, Default Filter will be used.
+- Shader #N Scale: Scale for this pass. The scale factor accumulates, i.e. 2x for first pass and 2x for second pass will give you a 4x total scale. If there is a scale factor for last pass, the result is stretched to screen with filter specificed in Default Filter.
+
+When you apply shaders, the RGUI shader settings are saved to a temporary file (either rgui.cgp or rgui.glslp) and loaded. The file persists after RetroArch exits. The file is saved to `video_shader_dir` directory in config. If you always want to load the RGUI preset on bootup, you can set `video_shader` option to this file.
 
 #### Converting Cg shaders to GLSL
 In some cases, Cg shaders cannot be supported. This goes for OpenGL ES drivers, and when EGL OpenGL contexts are used (KMS mode for instance). Using nVidia's `cgc` compiler, you can convert Cg shaders to GLSL shaders with the `cg2glsl` tool developed by us [here](https://github.com/Themaister/RetroArch/blob/master/tools/cg2glsl.py). It can convert single shaders as well as whole folder structures in batch.
