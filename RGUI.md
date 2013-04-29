@@ -9,9 +9,9 @@ It is also present on mobile platforms where RetroArch is supported.
 From command-line, RetroArch has a simple lifecycle, you start up a game and exit. Starting a new game, you would need to start RetroArch again.
 RGUI adds a layer on top of this model.
 
-### Features
-
 ![RGUI startup screen](rgui/rgui.png)
+
+### Features
 
 While RGUI cannot configure absolutely everything,
 it can do the most common things you would want to do while using RetroArch.
@@ -53,3 +53,20 @@ Regular input binds will apply, and binds here are defined in terms of the Retro
 - Up/Down D-pad (Default PC: Up/Down keys): Browse settings/files
 - Left/Right D-pad (Default PC: Left/Right keys): Toggle settings, or browse several items at once in file browser.
 
+### Starting a game
+TODO
+
+### Loading game from history
+TODO
+
+### Configuring shaders
+TODO
+
+### Configuring input
+TODO
+
+### Setting up joypad autoconfiguration (Linux)
+TODO
+
+### PlayStation disk swapping
+TODO
