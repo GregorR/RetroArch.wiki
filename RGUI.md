@@ -97,8 +97,6 @@ The format of this history file is a simple plaintext file with format:
     rom-path2;libretro-core-path2;core-name2
     ...
 
-![ROM History](rgui/history.png)
-
 ## Configuring shaders
 RGUI allows you to mix and match various shaders with arbitrary (up to 8) shader passes,
 with custom hardware filters and scale factors.
