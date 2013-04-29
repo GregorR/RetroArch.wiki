@@ -11,7 +11,7 @@ RGUI adds a layer on top of this model.
 
 ### Features
 
-![RGUI startup screen](/rgui/rgui.png)
+![RGUI startup screen](rgui/rgui.png)
 
 While RGUI cannot configure absolutely everything,
 it can do the most common things you would want to do while using RetroArch.
