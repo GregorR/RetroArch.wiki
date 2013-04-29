@@ -100,10 +100,10 @@ RGUI does not support mixing and matching with XML shaders as they don't fit wel
 #### Applying shaders
 Shader settings can be found in `Video Options`. The fundamental options are:
 
-- Apply Shader Changes - After changing shader settings, use this to apply changes. Changing shader settings is a somewhat expensive operation so it has to be done explicitly.
-- Default Filter - Choose hardware filter to use if a shader pass is not explicitly defined.
-- Load Shader Preset - Load a Cg/GLSL preset directly. Currently, the settings inside the preset isn't reflected in RGUI as shader presets support far more features than the settings described below. This behavior could potentially change in the future ...
-- Shader Passes - Number of shader passes to use. If you set this to 0, and use Apply Shader Changes, you use a "blank" shader. The Default Filter option will affect the stretching filter.
+- Apply Shader Changes: After changing shader settings, use this to apply changes. Changing shader settings is a somewhat expensive operation so it has to be done explicitly.
+- Default Filter: Choose hardware filter to use if a shader pass is not explicitly defined.
+- Load Shader Preset: Load a Cg/GLSL preset directly. Currently, the settings inside the preset isn't reflected in RGUI as shader presets support far more features than the settings described below. This behavior could potentially change in the future ...
+- Shader Passes: Number of shader passes to use. If you set this to 0, and use Apply Shader Changes, you use a "blank" shader. The Default Filter option will affect the stretching filter.
 
 For every shader pass you can configure:
 - Shader #N: Path to shader. All shaders must be of the same type (i.e. .cg or .glsl). Set `video_shader_dir` in config to set where browser starts to look for shaders.
