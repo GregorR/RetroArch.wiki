@@ -17,7 +17,7 @@ it can do the most common things you would want to do while using RetroArch.
 
 - Selecting libretro core
 - Load a game
-- Tweak per-libretro core options
+- Tweak per-libretro core options (e.g. colorization in GameBoy)
 - Load game from history (previous games played)
 - Save/load savestates
 - Configure shaders
@@ -69,7 +69,7 @@ You can then browse for a ROM with `Load Game`. To control where RGUI starts to 
 The browser will filter out extensions for the last core set in `Core`, and use that core when a ROM is loaded. If `libretro_path` in config is set with a full path to a core, this core is automatically selected once RGUI boots up (but you can still change the core afterwards).
 
 ### Loading game from history
-As ROMs are loaded, ROM and libretro core combination are saved to history.
+As ROMs are loaded, ROM and libretro core combinations are saved to history.
 To load these recently loaded games, use `Load Game (History)`.
 
 The history is saved to a file in same directory as RetroArch config file. If no config file was loaded in startup, history will not be saved or loaded, and will not exist in the main menu.
@@ -80,10 +80,26 @@ The format of this history file is a simple plaintext file with format:
     rom-path2;libretro-core-path2;core-name2
     ...
 
-![History](rgui/history.png)
+![ROM History](rgui/history.png)
 
 ### Configuring shaders
-TODO
+RGUI allows you to mix and match various shaders with arbitrary (up to 8) shader passes,
+with custom hardware filters and scale factors.
+
+#### Downloading shaders
+Shaders are user-supplied, and therefore not shipped with RetroArch on PC.
+We maintain a fairly large repository of various shaders in [common-shaders](https://github.com/libretro/common-shaders). You can download a .zip of the repo on Github.
+
+#### Important Notice on XML shaders
+While RetroArch supports XML shaders in .shader format, they are deprecated as of 0.9.9-wip1.
+RGUI does not support mixing and matching with XML shaders as they don't fit well into a mixing and matching scenario. Cg shaders (.cg), and straight GLSL formats (.glsl) are supported. Their multi-pass preset variants (.cgp for Cg, .glslp for GLSL) are also supported.
+
+#### Applying shaders
+Shader settings can be found in `Video Options`.
+
+#### Converting Cg shaders to GLSL
+In some cases, Cg shaders cannot be supported. This goes for OpenGL ES drivers, and when EGL OpenGL contexts are used (KMS mode for instance). Using nVidia's `cgc` compiler, you can convert Cg shaders to GLSL shaders with the `cg2glsl` tool developed by us [here](https://github.com/Themaister/RetroArch/blob/master/tools/cg2glsl.py). It can convert single shaders as well as whole folder structures in batch.
+100% compatibility is not guaranteed, but almost all shaders should work fine. Cg presets (.cgp) are not converted at the moment, but converting them is as simple as copying over the .cgp, rename it to .glslp and replace references to .cg files to .glsl.
 
 ### Configuring input
 TODO
