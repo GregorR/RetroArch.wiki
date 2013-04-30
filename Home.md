@@ -21,3 +21,4 @@ Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 ## Advanced features
 [[FFmpeg recording and live streaming]]<br/>
 [[Overlay image configuration]]<br/>
+[[KMS mode]]<br/>
