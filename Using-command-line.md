@@ -21,6 +21,7 @@ The config file with all options are documented [here](https://raw.github.com/Th
 
 ## `retroarch --help`
 Use it. You'll probably discover some features you didn't think about.
+   
     ===================================================================
     RetroArch: Frontend for libretro -- v0.9.9-wip1 --
 
