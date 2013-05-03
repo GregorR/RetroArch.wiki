@@ -6,6 +6,9 @@ Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 [[FAQ]]<br/>
 [[Using command line]]<br/>
 
+## Performance
+[[Getting optimal vsync performance]]
+
 ## RGUI
 [[RGUI]]<br/>
 
