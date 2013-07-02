@@ -21,6 +21,7 @@ Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 [[Compilation guide (Linux)]]<br/>
 [[Compilation guide (Windows)]]<br/>
 [[Compilation guide (OS X)]]<br/>
+[[Compilation guide (Android from Windows)]]<br/>
 
 ## Advanced features
 [[FFmpeg recording and live streaming]]<br/>
