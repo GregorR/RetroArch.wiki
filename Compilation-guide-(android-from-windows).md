@@ -33,6 +33,6 @@ Make sure you set NDK_ROOT to the path to your NDK and add that to your PATH in 
 
 When you need to rebuild the native code, run this from RetroArch/android/native:
 
-    ndk-build clean; ndk-build; /bin/cp -R -f libs/* ../phoenix/libs
+    ndk-build; /bin/cp -R -f libs/* ../phoenix/libs
 
 In Eclipse, set your workspace to RetroArch/android. Then do "Import... - Existing projects into workspace" to get the native and phoenix projects. Then, when you want to deploy to your device (make sure USB debugging is enabled) use Run or Debug to attach the debugger. When the native libs change I will tend to Clean before doing Run, to make sure the libs were repackaged in the apk. Google for more info about running and debugging Android apps in Eclipse.
