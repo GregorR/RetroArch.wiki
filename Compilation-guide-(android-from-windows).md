@@ -18,6 +18,7 @@ Make sure you set NDK_ROOT to the path to your NDK and add that to your PATH in 
     cd libretro-super
     ./libretro-fetch.sh              # can fail on fork() calls, repeat until all are up to date
     ./libretro-build-android.sh      # some cores may fail to compile (g++ "Argument list too long" error)
+                                     # see https://github.com/libretro/libretro-super/issues/10
 
 ### Building RetroArch
 
