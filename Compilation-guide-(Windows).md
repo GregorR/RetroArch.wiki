@@ -21,10 +21,10 @@ Then you can check out the source tree:
 
 Now we need to download the library pack and the headers pack, and extract them into the top directory of RetroArch. Pick the 32-bit or 64-bit archives depending on which architecture you're building for:
 
-https://github.com/downloads/Themaister/RetroArch/RetroArch-win32-libs.zip (32-bit)<br/>
-https://github.com/downloads/Themaister/RetroArch/RetroArch-win32-headers.zip (32-bit)<br/>
-https://github.com/downloads/Themaister/RetroArch/RetroArch-win64-headers.zip (64-bit)<br/>
-https://github.com/downloads/Themaister/RetroArch/RetroArch-win64-libs.zip (64-bit)<br/>
+http://themaister.net/retroarch-dl/RetroArch-win32-libs.zip (32-bit)<br/>
+http://themaister.net/retroarch-dl/RetroArch-win32-headers.zip (32-bit)<br/>
+http://themaister.net/retroarch-dl/RetroArch-win64-headers.zip (64-bit)<br/>
+http://themaister.net/retroarch-dl/RetroArch-win64-libs.zip (64-bit)<br/>
 
 Now build:
 
