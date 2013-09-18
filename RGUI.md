@@ -46,7 +46,9 @@ To help creating configs with a GUI, RetroArch-Phoenix is a suitable frontend.
 The config file with all options are documented [here](https://raw.github.com/Themaister/RetroArch/master/retroarch.cfg). On Linux and OSX, it is normally installed to `/etc/retroarch.cfg`. On Windows releases you'll find it in the directory along with `retroarch.exe` after a fresh zip extraction (it quickly gets overwritten).
 
 ### Warning
-While you are changing settings in runtime, they are not saved to disk afterwards on PC.
+While you are changing settings in runtime, they are not saved to disk afterwards on PC by default.
+If you want RetroArch to automatically write back the config, either set `config_save_on_exit = true` in config, or enable this under Settings -> Config Save On Exit from within RGUI.
+
 By design, the config file is considered immutable as it is likely maintained by the user,
 and should not be overwritten behind the users back. This is not the case on consoles however, where
 looking at the config manually isn't really an option for most users.
@@ -81,7 +83,7 @@ RGUI will use that as top folder. If `libretro_path` is a full path, it will sta
 
 Libretro cores are dynamic libraries (dll/so/dylib), and must be built or downloaded from somewhere else.
 On Windows, cores for x86 and x86_64 can be downloaded from RetroArch-Phoenix's updater.
-If you want to build from source, or have a look at what's available, see [Libretro organization](https://github.com/libretro/). In particular, check out [libretro-super](https://github.com/libretro/libretro-super).
+If you want to build from source, or have a look at what's available, see [Libretro organization](https://github.com/libretro/). In particular, check out [libretro-super](https://github.com/libretro/libretro-super) which is a collection of scripts which can automatically build and install many libretro cores.
 
 After loading a libretro core, you will see the name and version of the core in lower part of screen.
 You can then browse for a ROM with `Load Game`. To control where RGUI starts to browse for roms, set `rgui_browser_directory` in config. If not set, it'll start in root.
