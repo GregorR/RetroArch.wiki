@@ -86,6 +86,13 @@ It is possible to use individual overlays per button. The given image will be di
 
     overlay0_desc0_overlay = button.png
 
+#### Let overlay buttons move around when pressed
+For especially overlay buttons which map to analogs, it is useful to allow an image to follow
+the movement of the finger. To enable an overlay to follow the finger movement within its bounding area use the `movable` attribute:
+
+    overlay0_desc0_overlay = analog.png # Need some per-descriptor overlay
+    overlay0_desc0_movable = true # Overlay image will now move around
+
 #### Let buttons light up when they are pressed
 When using individial overlays per button it will make sense to have buttons light up when they are pressed. To do this, the alpha value per-button will be multiplied by a factor.
 
