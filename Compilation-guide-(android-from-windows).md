@@ -22,7 +22,7 @@ Make sure you set NDK_ROOT to the path to your NDK and add that to your PATH in 
 
 ### Building RetroArch
 
-    git clone https://github.com/Themaister/RetroArch.git
+    git clone https://github.com/libretro/RetroArch.git
     cd RetroArch/android/native
     ndk-build clean; ndk-build                # build native libs
     cd ../phoenix
