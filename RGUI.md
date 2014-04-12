@@ -176,8 +176,8 @@ There are a couple of options available to configure input outside RGUI.
 When using XInput driver on Windows, XInput-enabled gamepads will be automatically configured for you.
 Ideally, you shouldn't have to configure input at all with this.
 
-### Setting up joypad autoconfiguration (Linux)
-Linux port recently (after 0.9.9-wip1) got support for joypad hotplugging.
+### Setting up joypad autoconfiguration
+Version 0.9.9-wip1 got support for joypad hotplugging.
 This allows joypad to be plugged in and out of your machine while running.
 To have a more console-like experience, RetroArch supports joypad autoconfiguration, where the input config is updated depending on which devices are plugged in.
 
