@@ -19,6 +19,7 @@ cd libretro-super
 The RetroArch repo is fetched into the `libretro-super` folder as `retroarch` by `./libretro-fetch.sh` above.
 ```bash
 cd retroarch/android/phoenix
+android update project --path .
 android update project --path libs/googleplay/
 android update project --path libs/appcompat/
 ```
