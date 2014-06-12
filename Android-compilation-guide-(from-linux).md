@@ -4,7 +4,7 @@ You need a complete android development environment ready to develop native apps
 * Android SDK
 * Android NDK
 
-Use Google to figure out how to install that and make sure the appropriate executables from the above are in your path variable.
+Use Google to figure out how to install that and make sure the appropriate executables from the above are in your path variable. You should also be running some flavor of Linux.
 
 ## Building libretro cores
 ```bash
