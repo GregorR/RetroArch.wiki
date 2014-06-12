@@ -1,8 +1,9 @@
 ## Prerequisites
 
-You need a complete android development environment ready to develop native apps. That means:
+You need a complete android development environment ready to develop native apps. That means you have:
 * Android SDK
 * Android NDK
+* The [ant tool](http://ant.apache.org/)
 
 Use Google to figure out how to install that and make sure the appropriate executables from the above are in your path variable. You should also be running some flavor of Linux.
 
