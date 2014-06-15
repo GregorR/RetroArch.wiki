@@ -29,8 +29,10 @@ android update project --path libs/appcompat/
 Now edit `local.properties` to point to the location of your ndk directory by adding a line like this: `ndk.dir=/complete/path/to/android-ndk-r9d`
 ```bash
 mkdir -p assets/cores
+mkdir assets/overlays
 cp ../../../dist/android/armeabi-v7a/* assets/cores/ #replace armeabi-v7a here by mips or x86 for those targets
 cp -r ../../../dist/info/ assets/
+cp -r ../../../libretro-overlays/* assets/overlays/
 ant clean
 ant debug
 ```
