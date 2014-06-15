@@ -38,6 +38,5 @@ ant debug
 ```
 If all goes well, this will spit out an .apk, `bin/retroarch-debug.apk`. Put it on your device with
 ```bash
-adb -d install bin/retroarch-debug.apk
+adb install -r bin/retroarch-debug.apk
 ```
-Use `install -r` if you're reinstalling over an existing apk.
