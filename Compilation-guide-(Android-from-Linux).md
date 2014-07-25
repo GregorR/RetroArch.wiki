@@ -13,7 +13,7 @@ These instructions have been tested under Linux. They _may_ also work in windows
 git clone https://github.com/libretro/libretro-super.git
 cd libretro-super
 ./libretro-fetch.sh              
-NOCLEAN=1 ./libretro-build-android-mk.sh #omit NOCLEAN=1 if you'd like to perform make clean on every core before 
+NOCLEAN=1 ./libretro-build-android-mk.sh #omit NOCLEAN=1 if you'd like to perform make clean on every core before building each one
 ```
 `./libretro-fetch.sh` can fail on fork() calls, repeat until all are up to date  
 For `./libretro-build-android-mk.sh`, some cores may fail to compile (g++ "Argument list too long" error). See https://github.com/libretro/libretro-super/issues/10  
