@@ -48,13 +48,4 @@ mkdir ~/ra/cores
 sh libretro-install.sh ~/ra/cores
 ```
 
-### Building RetroArch-Phoenix (GUI launcher)
-If you want a GUI launcher as well, you can build it too:
-```bash
-git clone git://github.com/Themaister/RetroArch-Phoenix.git
-cd RetroArch-Phoenix
-make # Will build for GTK2 by default. If you're a KDE user or prefer Qt, you can build for Qt with make -f Makefile.qt.
-sudo make install
-```
-
 Enjoy! :)
