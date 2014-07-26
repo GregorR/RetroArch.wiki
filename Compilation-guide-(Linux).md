@@ -45,7 +45,7 @@ There is a [super-project](https://github.com/libretro/libretro-super) that is d
 cd .. #to libretro-super directory
 NOCLEAN=1 ./libretro-build.sh #remove NOCLEAN=1 if you wish to perform "make clean" on every repo before building 
 mkdir ~/ra/cores
-sh libretro-install.sh ~/ra/cores
+./libretro-install.sh ~/ra/cores
 ```
 
 Enjoy! :)
