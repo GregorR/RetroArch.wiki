@@ -47,5 +47,4 @@ NOCLEAN=1 ./libretro-build.sh #remove NOCLEAN=1 if you wish to perform "make cle
 mkdir ~/ra/cores
 ./libretro-install.sh ~/ra/cores
 ```
-
-Enjoy! :)
+You should now have a fully functional RetroArch build in `~/ra` Enjoy! :)
