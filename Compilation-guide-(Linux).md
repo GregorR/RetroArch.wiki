@@ -5,7 +5,6 @@ Compilation on Linux and BSD does not have many surprises, as its foundation is 
 - pkgconfig  
 - Working OpenGL headers (should be included by default, but you might need to install libgl/mesa development packages)
 
-
 ### Optional dependencies
 - libxml2-devel - For XML shaders and cheat support.
 - freetype-devel - TTF font rendering
@@ -16,6 +15,11 @@ Compilation on Linux and BSD does not have many surprises, as its foundation is 
 
 Some other libraries can be built support for as well, please refer to `./configure --help`.
 
+#### Satisfying dependencies under Fedora 20
+```bash
+sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel
+```
+This list of packages may not be complete.
 ### Getting the code
 ```bash
 git clone git://github.com/libretro/libretro-super.git
