@@ -6,17 +6,22 @@ You need a complete android development environment ready to develop native apps
 * The [ant tool](http://ant.apache.org/)
 
 Use Google to figure out how to install that and make sure the appropriate executables from the above are in your path variable.  
-These instructions have been tested under Linux. They _may_ also work in windows with cygwin.
+These instructions have been tested under Linux (Fedora 20). They _may_ also work in windows with cygwin.
 
-## Building libretro cores
+## Getting the code
 ```bash
 git clone https://github.com/libretro/libretro-super.git
 cd libretro-super
 ./libretro-fetch.sh              
-NOCLEAN=1 ./libretro-build-android-mk.sh #omit NOCLEAN=1 if you'd like to perform make clean on every core before building each one
 ```
 `./libretro-fetch.sh` can fail on fork() calls, repeat until all are up to date  
 For `./libretro-build-android-mk.sh`, some cores may fail to compile (g++ "Argument list too long" error). See https://github.com/libretro/libretro-super/issues/10  
+
+## Building the cores
+```bash
+NOCLEAN=1 ./libretro-build-android-mk.sh 
+```
+You can omit NOCLEAN=1 if you'd like to perform `make clean` on every core's repo before building each.
 
 ## Building RetroArch
 The RetroArch repo is fetched into the `libretro-super` folder as `retroarch` by `./libretro-fetch.sh` above.
