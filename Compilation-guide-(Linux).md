@@ -24,7 +24,7 @@ This list of packages may not be complete.
 ```bash
 git clone git://github.com/libretro/libretro-super.git
 cd libretro-super
-sh libretro-fetch.sh
+./libretro-fetch.sh
 ```
 
 ### Building RetroArch
