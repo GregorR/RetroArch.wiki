@@ -27,24 +27,26 @@ cd libretro-super
 sh libretro-fetch.sh
 ```
 
-This guide assumes you'd like to install retroarch into a folder called `~/ra`
-
 ### Building RetroArch
 ```bash
-cd retroarch
-./configure # Script will autodetect features. Refer to --help if you want to override anything, such as --prefix.
-make
-mkdir ~/ra
-make DESTDIR=~/ra install
+./retroarch-build.sh
 ```
 
 ### Building libretro cores
 You should at least build one libretro implementation so RetroArch can do stuff.
 There is a [super-project](https://github.com/libretro/libretro-super) that is designed to easily build every libretro port out there. To build every core:
 ```bash
+NOCLEAN=1 ./libretro-build.sh #
+```
+Omit NOCLEAN=1 if you wish to perform "make clean" on every repo before building 
+
+### Installing
+Let's assume you'd like to install RetroArch into a folder called `~/ra`
+```bash
+mkdir -p ~/ra/cores
+cd retroarch
+make DESTDIR=~/ra install
 cd .. #to libretro-super directory
-NOCLEAN=1 ./libretro-build.sh #remove NOCLEAN=1 if you wish to perform "make clean" on every repo before building 
-mkdir ~/ra/cores
 ./libretro-install.sh ~/ra/cores
 ```
 You should now have a fully functional RetroArch build in `~/ra` Enjoy! :)
