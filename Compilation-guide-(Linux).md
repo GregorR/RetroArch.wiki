@@ -17,7 +17,7 @@ Some other libraries can be built support for as well, please refer to `./config
 
 #### Satisfying dependencies under Fedora 20
 ```bash
-sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel
+sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel SDL2-devel SDL-devel
 ```
 This list of packages may not be complete.
 ### Getting the code
