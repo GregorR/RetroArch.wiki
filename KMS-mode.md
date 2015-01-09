@@ -15,3 +15,5 @@ After compiling RetroArch, you should see this when running `retroarch --feature
 		KMS/EGL context support: yes
 
 If KMS mode is working correctly, RetroArch should start up outside Xorg as well.
+
+See also: [Input drivers in Linux without Xorg](https://github.com/libretro/RetroArch/wiki/Input-drivers-in-Linux-without-Xorg)
