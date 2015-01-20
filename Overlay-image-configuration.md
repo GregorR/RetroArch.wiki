@@ -70,8 +70,8 @@ The format is:
 
 `button` corresponds to the input event being generated. The names are the same as in the general input config, e.g. input_player1_start would translate to start here. overlay_next is a special bind designed to swap to the next overlay, or wrap around to the first one. Button `nul` means no input.
 
-For an up-to-date view of what buttons are called, check:
-https://github.com/libretro/RetroArch/blob/master/input/overlay.c#L90
+For an up-to-date view of what buttons are called, check the `input_config_key_map` variable in:
+https://github.com/libretro/RetroArch/blob/master/input/input_keymaps.c
 
 `position_x` and `position_y` are the x and y coordinates in pixels of the source image for the center of the button. It is possible to use normalized coordinates as well. This is necessary when a full-screen overlay is not used. `overlay0_desc0_normalized = true` will force normalized coordinates. `overlay0_normalized = true` sets all descriptors to true unless overridden specifically.
 
