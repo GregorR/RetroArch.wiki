@@ -23,7 +23,7 @@ Binaries are provided for Windows (32-bit/64-bit) [here](http://themaister.net/r
 Note that these binaries can usually fairly outdated. You can usually find unofficial builds which are far more up-to-date.
 
 OSX binaries might be available on the forums, but you are expected to build it yourself.
-Ubuntu users should be able to use builds from [Hunterk's PPA](https://launchpad.net/~hunter-kaller/+archive/ppa).
+Ubuntu users should check out the official stable/nightly packages available on [Launchpad](https://launchpad.net/~libretro).
 
 ### How do I build from source?
 Linux/BSD: [[Compilation guide (Linux)]]<br/>
