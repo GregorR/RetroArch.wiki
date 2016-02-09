@@ -26,7 +26,7 @@ You can omit NOCLEAN=1 if you'd like to perform `make clean` on every core's rep
 ## Building RetroArch
 The RetroArch repo is fetched into the `libretro-super` folder as `retroarch` by `./libretro-fetch.sh` above.
 ```bash
-cd retroarch/android/phoenix
+cd retroarch/pkg/android/phoenix
 android update project --path .
 android update project --path libs/googleplay/
 android update project --path libs/appcompat/
