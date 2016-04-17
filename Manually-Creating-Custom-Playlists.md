@@ -23,3 +23,21 @@ DETECT
 
 
 ```
+###**Windows**
+Open on the Notepad application and File the Open. Find your Retroarch folder and navigate to /playists. RetroArch uses .lpl for their playists. These can be opened by selecting _All files_ in the bottom right drop down list. Example of a automatic .lpl file:
+```
+C:\Users\*username*\ROMS\Nintendo Entertainment System\Dr. Mario.nes
+Dr. Mario (Japan, USA)
+C:\Users\*username*\ROMS\RetroArch\cores\nestopia_libretro.dll
+Nestopia UE
+7623DFFD|crc
+Nintendo - Nintendo Entertainment System.lpl
+```
+Your custom .lpl can be set up a little differently. Paste this into Notepad
+```
+(ROM Path)
+(ROM Name)
+DETECT
+DETECT
+0|crc
+```
