@@ -19,6 +19,12 @@ Some other libraries can be built support for as well, please refer to `./config
 ```bash
 sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel SDL2-devel SDL-devel
 ```
+
+#### Satisfying dependencies under Debian/Ubuntu
+```bash
+apt-get install build-essential xorg-dev zlib1g-dev libfreetype6-dev libegl1-mesa-dev libgbm-dev nvidia-cg-toolkit nvidia-cg-dev libavcodec-dev libsdl2-dev libsdl-image1.2-dev libxml2-dev
+```
+
 This list of packages may not be complete.
 ### Getting the code
 ```bash
