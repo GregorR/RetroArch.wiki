@@ -22,7 +22,7 @@ sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l
 
 #### Satisfying dependencies under Debian/Ubuntu
 ```bash
-apt-get -y install build-essential xorg-dev zlib1g-dev libfreetype6-dev libegl1-mesa-dev libgbm-dev nvidia-cg-toolkit nvidia-cg-dev libavcodec-dev libsdl2-dev libsdl-image1.2-dev libxml2-dev
+apt-get -y install build-essential libxkbcommon-dev zlib1g-dev libfreetype6-dev libegl1-mesa-dev libgbm-dev nvidia-cg-toolkit nvidia-cg-dev libavcodec-dev libsdl2-dev libsdl-image1.2-dev libxml2-dev
 ```
 
 This list of packages may not be complete.
