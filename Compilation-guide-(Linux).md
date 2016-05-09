@@ -30,7 +30,7 @@ This list of packages may not be complete.
 ```bash
 git clone git://github.com/libretro/libretro-super.git
 cd libretro-super
-./libretro-fetch.sh
+SHALLOW_CLONE=1 ./libretro-fetch.sh
 ```
 
 ### Building RetroArch
