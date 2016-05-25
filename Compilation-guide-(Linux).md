@@ -17,7 +17,7 @@ Some other libraries can be built support for as well, please refer to `./config
 
 #### Satisfying dependencies under Fedora 23
 ```bash
-sudo yum install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel SDL2-devel SDL-devel perl-X11-Protocol perl-X11-Net-DBus
+sudo dnf install make automake gcc gcc-c++ kernel-devel mesa-libEGL-devel libv4l-devel libxkbcommon-devel mesa-libgbm-devel Cg libCg zlib-devel freetype-devel libxml2-devel ffmpeg-devel SDL2-devel SDL-devel perl-X11-Protocol perl-X11-Net-DBus
 ```
 
 #### Satisfying dependencies under Debian/Ubuntu
