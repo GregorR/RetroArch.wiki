@@ -1,5 +1,5 @@
 #Custom Playlists
-In RetroArch files are sorted automatically with **Playlists**. While this is a hand feature, sometimes you want to sort them yourself. This is not currently supported as a UI, but you can accomplish it manually. This guide is done on a Mac and for Windows soon.
+In RetroArch files are sorted automatically with **Playlists**. While this is a hand feature, sometimes you want to sort them yourself. This is not currently supported as a UI, but you can accomplish it manually. This guide is done for a Mac and Windows.
 
 ###**Mac**
 Right-click on the RetroArch application and select 'Show Package Contents'. Navigate to Contents/Resources/playlists RetroArch uses .lpl for their playlists. This can be opened and edited by TextEdit. Example of a automatic .lpl file:
