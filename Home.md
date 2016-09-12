@@ -10,6 +10,7 @@ Done:
 * General bugfixes to make Netplay bulletproof.
 
 Todo:
+* Fix sync_frames=0 mode. Right now it goes at about 1 frame per second due to blocking bugs :)
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
