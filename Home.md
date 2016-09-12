@@ -11,7 +11,7 @@ Done:
 
 Todo:
 * Support for loading state over Netplay
-* * Support for launching Netplay on an existing session?
+  * Support for launching Netplay on an existing session?
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
 * Frame CRCing as a last resort for sync (probably only necessary for cores with nondeterminism. If they have HEAVY nondeterminism, still useless)
 * Fix spectator mode. It used to slowly lose time. It might still, or it might not even work right now.
