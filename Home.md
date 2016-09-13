@@ -4,7 +4,7 @@ Done:
 * Removed the "here there be dragons" sign that prevented anyone else from looking at this code.
 * Added a README that lightly documents how RetroArch's Netplay works.
 * Netplay ring buffer hardened to prevent overruns, which previously caused insane desyncs.
-* Ripped out UDP. Everything is done over TCP now. The previous implementation demanded reliability and in-order guarantees anyway, so UDP was just silly.
+* Ripped out UDP. Everything is done over TCP now. The previous implementation demanded reliability and in-order guarantees anyway, so UDP was just silly. Note that the protocol has also changed in more fundamental ways, so it's not really possible to make a "UDP or TCP" option except by having two incompatible implementations of Netplay.
 * Removed all limits on the size of the replay buffer. You want to allow 10 seconds of drift? 10 seconds of drift it is!
 * Made stalling work without blocking the UI thread.
 * General bugfixes to make Netplay bulletproof.
