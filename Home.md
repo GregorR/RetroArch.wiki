@@ -11,6 +11,7 @@ Done:
 
 Todo:
 * Infinite testing, of course!
+* New disconnection detection
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
