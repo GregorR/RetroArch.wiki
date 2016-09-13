@@ -11,12 +11,12 @@ Done:
 
 Todo:
 * Infinite testing, of course!
+* Fix spectator mode. It used to slowly lose time. It might still, or it might not even work right now.
 * New disconnection detection
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
 * Frame CRCing as a last resort for sync (probably only necessary for cores with nondeterminism. If they have HEAVY nondeterminism, still useless)
-* Fix spectator mode. It used to slowly lose time. It might still, or it might not even work right now.
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
 * Super-future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
