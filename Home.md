@@ -12,7 +12,6 @@ Done:
 Todo:
 * Infinite testing, of course!
 * Fix spectator mode. It used to slowly lose time. It might still, or it might not even work right now.
-* New disconnection detection
 * Fix remote pausing. There's a pause command implemented that's never sent, but it's very buggy, as it doesn't keep local and remote pause separate. Making this work right is necessary to use the menu during Netplay.
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
