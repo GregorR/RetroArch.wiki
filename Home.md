@@ -1,6 +1,6 @@
 This is a fork of RetroArch intended to fix its wonderful-but-imperfect Netplay.
 
-Done:
+Done and merged upstream:
 * Removed the "here there be dragons" sign that prevented anyone else from looking at this code.
 * Added a README that lightly documents how RetroArch's Netplay works.
 * Netplay ring buffer hardened to prevent overruns, which previously caused insane desyncs.
