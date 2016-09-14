@@ -12,16 +12,16 @@ Done and merged upstream:
 Done:
 * Remote pausing. The Netplay support for remote pausing is in the netplay-new-features branch. The frontend support for *telling* Netplay that it's paused is in netplay-new-features-iffy, because it uses an ugly polling approach, and there may be something better.
 * Stalling without rerunning frames. Netplay is now one of the many reasons the frontend may pause.
+* Support for loading state over Netplay. Similarly to remote pausing, because the frontend changes were iffy, they're in netplay-new-features-iffy.
 
 Todo:
 * Infinite testing, of course!
-* Support for loading state over Netplay
-  * Support for launching Netplay on an existing session?
 * UDP as redundancy for TCP: Still send input over TCP, but send it over UDP as well, and use the UDP data whenever possible. That gets the speed of UDP with the reliability of TCP.
 * Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
 * Frame CRCing as a last resort for sync (probably only necessary for cores with nondeterminism. If they have HEAVY nondeterminism, still useless)
   * Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
+* Super-future: Support for launching Netplay on an existing session.
 * Super-future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
