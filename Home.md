@@ -11,10 +11,10 @@ Done:
 
 Todo:
 * Infinite testing, of course!
-* Fix spectator mode. It used to slowly lose time. It might still, or it might not even work right now.
 * Fix remote pausing. There's a pause command implemented that's never sent, but it's very buggy, as it doesn't keep local and remote pause separate. Making this work right is necessary to use the menu during Netplay.
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
+* Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
 * Frame CRCing as a last resort for sync (probably only necessary for cores with nondeterminism. If they have HEAVY nondeterminism, still useless)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
