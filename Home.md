@@ -14,6 +14,7 @@ Todo:
 * Fix remote pausing. There's a pause command implemented that's never sent, but it's very buggy, as it doesn't keep local and remote pause separate. Making this work right is necessary to use the menu during Netplay.
 * Support for loading state over Netplay
   * Support for launching Netplay on an existing session?
+* UDP as redundancy for TCP: Still send input over TCP, but send it over UDP as well, and use the UDP data whenever possible. That gets the speed of UDP with the reliability of TCP.
 * Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
 * General "must-rewind" feature, in particular so that player flipping becomes deterministic.
 * Frame CRCing as a last resort for sync (probably only necessary for cores with nondeterminism. If they have HEAVY nondeterminism, still useless)
