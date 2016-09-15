@@ -14,11 +14,11 @@ Done:
 * Stalling without rerunning frames. Netplay is now one of the many reasons the frontend may pause.
 * Support for loading state over Netplay. Similarly to remote pausing, because the frontend changes were iffy, they're in netplay-new-features-iffy.
 * Frame CRCing as a last resort for sync. Configurable by netplay_check_frames or the --check-frames option.
+* Deterministic player flipping.
 
 Todo:
 * Infinite testing, of course!
 * Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
-* Deterministic player flipping.
 * Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
 * Probably not: UDP as redundancy for TCP: Still send input over TCP, but send it over UDP as well, and use the UDP data whenever possible. That gets the speed of UDP with the reliability of TCP. The only reason I'd bother is if people continue whinging about TCP vs UDP (most of whom haven't even *tried* the Netplay as is...)
