@@ -13,7 +13,7 @@ Done and merged upstream:
 * Support for loading state over Netplay. Similarly to remote pausing, because the frontend changes were iffy, they're in netplay-new-features-iffy.
 * Frame CRCing as a last resort for sync. Configurable by netplay_check_frames or the --check-frames option.
 * Deterministic player flipping.
-* Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
+* Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 
 Done:
 * Loading state over netplay (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
