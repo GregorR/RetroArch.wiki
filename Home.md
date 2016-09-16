@@ -1,6 +1,7 @@
-This is a fork of RetroArch intended to fix its wonderful-but-imperfect Netplay.
+This is a fork of RetroArch intended to fix and improve its Netplay.
 
-Done and merged upstream:
+## Done and merged upstream
+
 * Removed the "here there be dragons" sign that prevented anyone else from looking at this code.
 * Added a README that lightly documents how RetroArch's Netplay works.
 * Netplay ring buffer hardened to prevent overruns, which previously caused insane desyncs.
@@ -15,10 +16,12 @@ Done and merged upstream:
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 
-Done:
+## Done, unmerged
+
 * Loading state over netplay (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
 
-Todo:
+## Todo
+
 * Infinite testing, of course!
 * Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
@@ -27,7 +30,7 @@ Todo:
 * Super-future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
 
-UDP:
+## UDP
 
 I really, really don't want to reintroduce UDP. The problem is thus: Certain events, such as player flipping and savestate loading, cause synchronization points, and those synchronization points absolutely must be received in order.
 
