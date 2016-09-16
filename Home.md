@@ -8,14 +8,16 @@ Done and merged upstream:
 * Removed all limits on the size of the replay buffer. You want to allow 10 seconds of drift? 10 seconds of drift it is!
 * Made stalling work without blocking the UI thread.
 * General bugfixes to make Netplay bulletproof.
-
-Done:
-* Remote pausing. The Netplay support for remote pausing is in the netplay-new-features branch. The frontend support for *telling* Netplay that it's paused is in netplay-new-features-iffy, because it uses an ugly polling approach, and there may be something better.
+* Remote pausing. The Netplay support for remote pausing is in upstream. The frontend support for *telling* Netplay that it's paused is in netplay-new-features-iffy, because it uses an ugly polling approach, and there may be something better.
 * Stalling without rerunning frames. Netplay is now one of the many reasons the frontend may pause.
 * Support for loading state over Netplay. Similarly to remote pausing, because the frontend changes were iffy, they're in netplay-new-features-iffy.
 * Frame CRCing as a last resort for sync. Configurable by netplay_check_frames or the --check-frames option.
 * Deterministic player flipping.
 * Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
+
+Done:
+* Remote pausing (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
+* Loading state over netplay (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
 
 Todo:
 * Infinite testing, of course!
