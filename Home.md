@@ -16,7 +16,6 @@ Done and merged upstream:
 * Fix spectator mode. It used to slowly lose time. Lately, it doesn't even work. I haven't touched it, so it continues to not work.
 
 Done:
-* Remote pausing (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
 * Loading state over netplay (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
 
 Todo:
