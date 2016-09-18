@@ -16,10 +16,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay.
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 
-## Done, unmerged
-
-* Loading state over netplay (frontend changes). In netplay-new-features-iffy pending a decision on the right way to do it.
-
 ## Todo
 
 * Infinite testing, of course!
