@@ -19,7 +19,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay.
 ## Todo
 
 * Infinite testing, of course!
-* There are definitely still some weird behaviors in terms of disconnection that need to be hammered out.
+* Reconnection doesn't reset flip state right now, which can cause confusion.
 * Support for launching Netplay on an existing session. I want to do this, but most of the changes are in the menu. If somebody who isn't me is willing to do the menu changes, I'll do the netplay changes, just contact me.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
