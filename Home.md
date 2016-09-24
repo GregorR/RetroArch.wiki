@@ -93,6 +93,8 @@ Nonworking because of non-retropad input:
 These are cores that didn't work for me regardless of netplay.
 
 * mednafen_lynx
+* pcsx1
+* pcsx_rearmed
 
 ### Untested
 
@@ -110,7 +112,6 @@ These are cores that didn't work for me regardless of netplay.
 * mupen64plus
 * nxengine
 * o2em
-* pcsx_rearmed
 * ppsspp
 * prboom
 * prosystem
