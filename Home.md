@@ -67,6 +67,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 * bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
 * quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
+* genesis_plus_gx (Game Gear/MegaDrive): “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 
 Nonworking because of non-retropad input:
 * 81
@@ -80,7 +81,6 @@ Nonworking because of non-retropad input:
 
 * 4do
 * fbalpha2012
-* genesis_plus_gx
 * gpsp
 * gw
 * handy
