@@ -42,3 +42,71 @@ The relationship between other, self and read in the current implementation must
 The relationship becomes remarkably more complicated with four heads. Other ≤ self, other ≤ readahead, read ≤ readahead, and self, read and readahead must all make sure neither to overstep other nor to oversteap read, since read may now lag behind other.
 
 That's all doable. There's nothing preventing it from being done. However, a big problem with the maintenance of the Netplay code up until this point is that nobody understood how it worked. I've simplified and documented the assumptions, but it's still nontrivial. Making it even _more_ complicated is not worth the disputable performance benefit of UDP.
+
+== Tested cores
+
+Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
+
+=== Working
+
+=== Nonworking
+
+=== Untested
+
+* 2048
+* 3dengine
+* 4do
+* 81
+* bluemsx
+* bsnes_accuracy
+* bsnes_balanced
+* bsnes_cplusplus98
+* bsnes_mercury_accuracy
+* bsnes_mercury_balanced
+* bsnes_mercury_performance
+* bsnes_performance
+* desmume
+* dinothawr
+* dosbox
+* fceumm
+* fmsx
+* fuse
+* genesis_plus_gx
+* gpsp
+* gw
+* handy
+* hatari
+* lutro
+* mame2003
+* mame2014
+* mame
+* mednafen_gba
+* mednafen_lynx
+* mednafen_ngp
+* mednafen_pce_fast
+* mednafen_pcfx
+* mednafen_supergrafx
+* mednafen_vb
+* mednafen_wswan
+* meteor
+* mupen64plus
+* nestopia
+* nxengine
+* o2em
+* pcsx_rearmed
+* picodrive
+* ppsspp
+* prboom
+* prosystem
+* quicknes
+* scummvm
+* snes9x
+* stella
+* stonesoup
+* tgbdual
+* tyrquake
+* vbam
+* vba_next
+* vecx
+* virtualjaguar
+* yabause
