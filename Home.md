@@ -58,6 +58,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_performance
 * fceumm
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
+* mednafen_ngp
+* mednafen_pce_fast
 * meteor
 * nestopia
 * snes9x
@@ -74,6 +76,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
+* handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
 
 Nonworking because of non-retropad input:
 * 81
@@ -82,21 +85,23 @@ Nonworking because of non-retropad input:
 * dosbox
 * fmsx
 * fuse
+* hatari
+
+### Untestable
+
+These are cores that didn't work for me regardless of netplay.
+
+* mednafen_lynx
 
 ### Untested
 
 * 4do
 * fbalpha2012
 * gw
-* handy
-* hatari
 * lutro
 * mame
 * mame2003
 * mame2014
-* mednafen_lynx
-* mednafen_ngp
-* mednafen_pce_fast
 * mednafen_pcfx
 * mednafen_psx_hw
 * mednafen_supergrafx
