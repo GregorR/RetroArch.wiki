@@ -47,11 +47,13 @@ That's all doable. There's nothing preventing it from being done. However, a big
 
 Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
 
-=== Working
+### Working
 
-=== Nonworking
+* snes9x2010
 
-=== Untested
+### Nonworking
+
+### Untested
 
 * 2048
 * 3dengine
@@ -68,6 +70,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * desmume
 * dinothawr
 * dosbox
+* fbalpha2012
 * fceumm
 * fmsx
 * fuse
@@ -76,15 +79,17 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * gw
 * handy
 * hatari
+* libcurl.so
 * lutro
+* mame
 * mame2003
 * mame2014
-* mame
 * mednafen_gba
 * mednafen_lynx
 * mednafen_ngp
 * mednafen_pce_fast
 * mednafen_pcfx
+* mednafen_psx_hw
 * mednafen_supergrafx
 * mednafen_vb
 * mednafen_wswan
@@ -101,6 +106,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * quicknes
 * scummvm
 * snes9x
+* snes9x2005
 * stella
 * stonesoup
 * tgbdual
