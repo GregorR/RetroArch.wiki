@@ -57,6 +57,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_mercury_balanced
 * bsnes_mercury_performance
 * bsnes_performance
+* fceumm
+* nestopia
 * snes9x
 * snes9x2005
 * snes9x2010
@@ -64,6 +66,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ### Nonworking
 
 * bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
+* quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 
 ### Untested
 
@@ -76,7 +79,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * dinothawr
 * dosbox
 * fbalpha2012
-* fceumm
 * fmsx
 * fuse
 * genesis_plus_gx
@@ -100,7 +102,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mednafen_wswan
 * meteor
 * mupen64plus
-* nestopia
 * nxengine
 * o2em
 * pcsx_rearmed
@@ -108,7 +109,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * ppsspp
 * prboom
 * prosystem
-* quicknes
 * scummvm
 * stella
 * stonesoup
