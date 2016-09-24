@@ -77,6 +77,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
+* mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
 
 Nonworking because of non-retropad input:
 * 81
@@ -103,7 +104,6 @@ These are cores that didn't work for me regardless of netplay.
 * mame2003
 * mame2014
 * mednafen_pcfx
-* mednafen_psx_hw
 * mednafen_supergrafx
 * mednafen_vb
 * mednafen_wswan
