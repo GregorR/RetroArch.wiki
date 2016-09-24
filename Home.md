@@ -60,6 +60,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
 * mednafen_pce_fast
+* mednafen_vb
 * meteor
 * nestopia
 * snes9x
@@ -78,6 +79,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
 * mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
+* mupen64plus: I have sometimes had this working, but usually loading the initial state causes segfaults.
 
 Nonworking because of non-retropad input:
 * 81
@@ -107,9 +109,7 @@ These are cores that didn't work for me regardless of netplay.
 * mame2014
 * mednafen_pcfx
 * mednafen_supergrafx
-* mednafen_vb
 * mednafen_wswan
-* mupen64plus
 * nxengine
 * o2em
 * ppsspp
