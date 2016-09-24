@@ -86,7 +86,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * gw
 * handy
 * hatari
-* libcurl.so
 * lutro
 * mame
 * mame2003
