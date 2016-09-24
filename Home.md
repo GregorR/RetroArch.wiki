@@ -19,6 +19,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay.
 ## Todo
 
 * Infinite testing, of course!
+* A lot of issues seem to have cropped up with reconnectability. They need to be fixed.
 * Compression of savestates when sent over the network.
 * Support for launching Netplay on an existing session. This is half-done for the host side (if you start hosting the client can join any time), but not touched for the client side. Most of the changes are in the menu. If somebody who isn't me is willing to do the menu changes, I'll do the netplay changes, just contact me.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
