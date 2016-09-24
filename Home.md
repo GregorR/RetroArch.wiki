@@ -29,6 +29,8 @@ This is a fork of RetroArch intended to fix and improve its Netplay.
 
 ## UDP
 
+(NOTE: Upon some testing over FAST networks, I'm starting to think I may need to rethink my whole hatred of UDP.)
+
 I really, really don't want to reintroduce UDP. The problem is thus: Certain events, such as player flipping and savestate loading, cause synchronization points, and those synchronization points absolutely must be received in order.
 
 Now, that doesn't make UDP impossible. One could send synchronization events over TCP and input events over UDP. However, that adds a complication:
@@ -49,6 +51,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ### Working
 
+* snes9x
+* snes9x2005
 * snes9x2010
 
 ### Nonworking
@@ -105,8 +109,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * prosystem
 * quicknes
 * scummvm
-* snes9x
-* snes9x2005
 * stella
 * stonesoup
 * tgbdual
