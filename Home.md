@@ -51,11 +51,19 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ### Working
 
+* bsnes_accuracy
+* bsnes_balanced
+* bsnes_mercury_accuracy
+* bsnes_mercury_balanced
+* bsnes_mercury_performance
+* bsnes_performance
 * snes9x
 * snes9x2005
 * snes9x2010
 
 ### Nonworking
+
+* bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
 
 ### Untested
 
@@ -64,13 +72,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * 4do
 * 81
 * bluemsx
-* bsnes_accuracy
-* bsnes_balanced
-* bsnes_cplusplus98
-* bsnes_mercury_accuracy
-* bsnes_mercury_balanced
-* bsnes_mercury_performance
-* bsnes_performance
 * desmume
 * dinothawr
 * dosbox
