@@ -51,6 +51,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ### Working
 
+* bnes
 * bsnes_accuracy
 * bsnes_balanced
 * bsnes_mercury_accuracy
@@ -60,6 +61,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * fceumm
 * nestopia
 * snes9x
+* snes9x2002
 * snes9x2005
 * snes9x2010
 
