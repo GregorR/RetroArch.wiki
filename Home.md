@@ -57,11 +57,15 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_mercury_performance
 * bsnes_performance
 * fceumm
+* mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
+* meteor
 * nestopia
 * snes9x
 * snes9x2002
 * snes9x2005
 * snes9x2010
+* vbam
+* vba_next
 
 ### Nonworking
 
@@ -69,6 +73,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
+* gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 
 Nonworking because of non-retropad input:
 * 81
@@ -82,7 +87,6 @@ Nonworking because of non-retropad input:
 
 * 4do
 * fbalpha2012
-* gpsp
 * gw
 * handy
 * hatari
@@ -90,7 +94,6 @@ Nonworking because of non-retropad input:
 * mame
 * mame2003
 * mame2014
-* mednafen_gba
 * mednafen_lynx
 * mednafen_ngp
 * mednafen_pce_fast
@@ -99,7 +102,6 @@ Nonworking because of non-retropad input:
 * mednafen_supergrafx
 * mednafen_vb
 * mednafen_wswan
-* meteor
 * mupen64plus
 * nxengine
 * o2em
@@ -112,8 +114,6 @@ Nonworking because of non-retropad input:
 * stonesoup
 * tgbdual
 * tyrquake
-* vbam
-* vba_next
 * vecx
 * virtualjaguar
 * yabause
