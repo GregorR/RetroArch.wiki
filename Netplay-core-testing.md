@@ -1,0 +1,78 @@
+Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
+
+## Working
+
+* bnes
+* bsnes_accuracy
+* bsnes_balanced
+* bsnes_mercury_accuracy
+* bsnes_mercury_balanced
+* bsnes_mercury_performance
+* bsnes_performance
+* fceumm
+* mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
+* mednafen_ngp
+* mednafen_pce_fast
+* mednafen_vb
+* meteor
+* nestopia
+* snes9x
+* snes9x2002
+* snes9x2005
+* snes9x2010
+* vbam
+* vba_next
+
+## Nonworking
+
+* bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
+* quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
+* genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
+* picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
+* gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
+* handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
+* mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
+* mupen64plus: I have sometimes had this working, but usually loading the initial state causes segfaults.
+
+Nonworking because of non-retropad input:
+* 81
+* bluemsx
+* desmume
+* dosbox
+* fmsx
+* fuse
+* hatari
+
+## Untestable
+
+These are cores that didn't work for me regardless of netplay.
+
+* mednafen_lynx
+* pcsx1
+* pcsx_rearmed
+
+## Untested
+
+* 4do
+* fbalpha2012
+* gw
+* lutro
+* mame
+* mame2003
+* mame2014
+* mednafen_pcfx
+* mednafen_supergrafx
+* mednafen_wswan
+* nxengine
+* o2em
+* ppsspp
+* prboom
+* prosystem
+* scummvm
+* stella
+* stonesoup
+* tgbdual
+* tyrquake
+* vecx
+* virtualjaguar
+* yabause
