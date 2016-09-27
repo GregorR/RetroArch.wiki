@@ -10,6 +10,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_mercury_performance
 * bsnes_performance
 * fceumm
+* gambatte
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
 * mednafen_pce_fast
@@ -20,8 +21,14 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * snes9x2002
 * snes9x2005
 * snes9x2010
+* stella¹
+* tgbdual
 * vbam
 * vba_next
+* vecx
+* virtualjaguar¹
+
+¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
 
 ## Nonworking
 
@@ -30,6 +37,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
+* ppsspp: Savestates segfault early in execution.
+* prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay would probably work (with delay_frames=0)
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
 * mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
@@ -43,6 +52,7 @@ Nonworking because of non-retropad input:
 * fmsx
 * fuse
 * hatari
+* scummvm
 
 ## Untestable
 
@@ -65,14 +75,7 @@ These are cores that didn't work for me regardless of netplay.
 * mednafen_wswan
 * nxengine
 * o2em
-* ppsspp
 * prboom
-* prosystem
-* scummvm
-* stella
 * stonesoup
-* tgbdual
 * tyrquake
-* vecx
-* virtualjaguar
 * yabause
