@@ -32,6 +32,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Nonworking
 
+* 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useuless state.
 * quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
@@ -42,6 +43,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
 * mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
 * mupen64plus: I have sometimes had this working, but usually loading the initial state causes segfaults.
+* yabause: Loading states either does nothing or segfaults. Yay?
 
 Nonworking because of non-retropad input:
 * 81
@@ -64,7 +66,6 @@ These are cores that didn't work for me regardless of netplay.
 
 ## Untested
 
-* 4do
 * fbalpha2012
 * lutro
 * mame
@@ -78,4 +79,3 @@ These are cores that didn't work for me regardless of netplay.
 * prboom
 * stonesoup
 * tyrquake
-* yabause
