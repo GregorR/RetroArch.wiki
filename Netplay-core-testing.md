@@ -32,7 +32,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Nonworking
 
-* bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
 * quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
@@ -58,6 +57,7 @@ Nonworking because of non-retropad input:
 
 These are cores that didn't work for me regardless of netplay.
 
+* bsnes_cplusplus98
 * mednafen_lynx
 * pcsx1
 * pcsx_rearmed
