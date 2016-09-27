@@ -28,6 +28,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_cplusplus98: I can't get this core to load at all, let alone with netplay.
 * quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
+* gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
@@ -55,7 +56,6 @@ These are cores that didn't work for me regardless of netplay.
 
 * 4do
 * fbalpha2012
-* gw
 * lutro
 * mame
 * mame2003
