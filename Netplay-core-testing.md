@@ -13,6 +13,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * bsnes_performance
 * fceumm
 * gambatte
+* genesis_plus_gx
 * mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
 * mame2003¹
 * mame2010¹
@@ -24,6 +25,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * meteor
 * mupen64plus
 * nestopia
+* picodrive
 * quicknes
 * snes9x
 * snes9x2002
@@ -42,9 +44,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 
 * 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useuless state.
 * fbalpha2012: Client segfaults upon trying to load state. [Reported](https://github.com/libretro/fbalpha/issues/92).
-* genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd. [Reported](https://github.com/libretro/picodrive/issues/36) by way of a shared report with picodrive.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
-* picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar? [Reported](https://github.com/libretro/picodrive/issues/36).
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds.
 * prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay would probably work (with delay_frames=0). [Reported](https://github.com/libretro/prosystem-libretro/issues/12).
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
