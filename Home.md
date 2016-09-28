@@ -20,6 +20,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 
 * Infinite testing, of course!
 * Savestate "quirks" API. If netplay (and rewind) could know how quirky a particular core's savestates are, it could adapt. The particular quirks that must be tracked are:
+ * States don't work "early" in execution.
  * States are per-session and cannot be transmitted over network or saved to disk.
  * States are architecture-dependent.
  * States are incomplete, and will only work in temporally-local situations.
