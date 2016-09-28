@@ -11,6 +11,9 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_performance
 * fceumm
 * gambatte
+* mame¹
+* mame2003¹
+* mame2014¹
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
 * mednafen_pce_fast
@@ -68,9 +71,6 @@ These are cores that didn't work for me regardless of netplay.
 
 * fbalpha2012
 * lutro
-* mame
-* mame2003
-* mame2014
 * mednafen_pcfx
 * mednafen_supergrafx
 * mednafen_wswan
