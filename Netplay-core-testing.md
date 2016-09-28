@@ -42,7 +42,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay would probably work (with delay_frames=0). [Reported](https://github.com/libretro/prosystem-libretro/issues/12).
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
-* mednafen_psx_hw: Gets close to working but is fussy about how it handles savestates and rendering. The peers do stay in sync, but as long as they're on netplay they can't SEE anything. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/92)
+* mednafen_psx_hw: Gets close to working but is fussy about how it handles savestates and rendering. The peers do stay in sync, but as long as they're on netplay they can't SEE anything. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/92).
 * yabause: Somehow savestates seem to work fine unless they're sent over the network. Yes, I know that that makes no sense.
 
 Nonworking because of non-retropad input:
