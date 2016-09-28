@@ -70,6 +70,15 @@ These are cores that didn't work for me regardless of netplay.
 * pcsx1
 * pcsx_rearmed
 
+## Workarounds
+
+A workaround was recently added to netplay to avoid saving states in the first 60 frames. This shouldn't be necessary, but fixed some cores (and half-fixed others). The following cores were affected by this change, and should be fixed not to require it.
+
+* mednafen_psx
+* mupen64plus
+* ppsspp
+* quicknes
+
 ## Untested
 
 * lutro
