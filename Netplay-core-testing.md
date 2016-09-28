@@ -16,7 +16,9 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mednafen_pce_fast
 * mednafen_vb
 * meteor
+* mupen64plus
 * nestopia
+* quicknes
 * snes9x
 * snes9x2002
 * snes9x2005
@@ -33,17 +35,15 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ## Nonworking
 
 * 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useuless state.
-* quicknes: Well, semi-working. Savestating seems inconsistent and sometimes fails (!). I haven't managed to cause desync, but check_frames is a disaster and almost invariably one side or the other will switch to delay_frames=0 due to a savestate failure at some point.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar?
-* ppsspp: Savestates segfault early in execution.
+* ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds.
 * prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay would probably work (with delay_frames=0)
 * gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
-* mednafen_psx_hw: Savestates are very fussy. Starting in host mode causes the emulator to immediately quit (call exit) when it savestates at frame 1.
-* mupen64plus: I have sometimes had this working, but usually loading the initial state causes segfaults.
-* yabause: Loading states either does nothing or segfaults. Yay?
+* mednafen_psx_hw: Gets close to working but is fussy about how it handles savestates and rendering. The peers do stay in sync, but as long as they're on netplay they can't SEE anything...
+* yabause: Somehow savestates seem to work fine unless they're sent over the network. Yes, I know that that makes no sense.
 
 Nonworking because of non-retropad input:
 * 81
