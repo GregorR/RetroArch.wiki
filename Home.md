@@ -20,10 +20,10 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 
 * Infinite testing, of course!
 * Savestate "quirks" API. If netplay (and rewind) could know how quirky a particular core's savestates are, it could adapt. The particular quirks that must be tracked are:
-** States are per-session and cannot be transmitted over network or saved to disk.
-** States are architecture-dependent.
-** States are incomplete, and will only work in temporally-local situations.
-** States are generally quirky in some way and shouldn't be leaned on too heavily.
+ * States are per-session and cannot be transmitted over network or saved to disk.
+ * States are architecture-dependent.
+ * States are incomplete, and will only work in temporally-local situations.
+ * States are generally quirky in some way and shouldn't be leaned on too heavily.
 * Compression of savestates when sent over the network.
 * Support for launching Netplay on an existing session. This is half-done for the host side (if you start hosting the client can join any time), but not touched for the client side. Most of the changes are in the menu. If somebody who isn't me is willing to do the menu changes, I'll do the netplay changes, just contact me.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
