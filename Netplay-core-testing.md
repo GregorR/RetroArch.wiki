@@ -14,6 +14,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * fceumm
 * gambatte
 * genesis_plus_gx
+* gpsp
 * mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
 * mame2003¹
 * mame2010¹
@@ -21,8 +22,10 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
 * mednafen_pce_fast
+* mednafen_snes
 * mednafen_vb
 * meteor
+* mgba
 * mupen64plus
 * nestopia
 * picodrive
@@ -47,7 +50,6 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds.
 * prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay would probably work (with delay_frames=0). [Reported](https://github.com/libretro/prosystem-libretro/issues/12).
-* gpsp: The second player just seems to have no interest in actually transmitting the server's input. Maybe it bypasses the frontend's input somehow?
 * handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
 * mednafen_psx: Savestate size changes. Works if I force the savestate size to something big enough for all plausible savestates. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/94).
 * yabause: Somehow savestates seem to work fine unless they're sent over the network. Yes, I know that that makes no sense.
@@ -87,10 +89,8 @@ A workaround was recently added to netplay to avoid saving states in the first 6
 * dinothawr
 * lutro
 * mednafen_pcfx
-* mednafen_snes
 * mednafen_supergrafx
 * mednafen_wswan
-* mgba
 * nxengine
 * o2em
 * prboom
