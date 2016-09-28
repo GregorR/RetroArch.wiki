@@ -38,6 +38,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ## Nonworking
 
 * 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useuless state.
+* fbalpha2012: Client segfaults upon trying to load state.
 * genesis_plus_gx: “Content SRAM sizes do not correspond.”, in spite of having the same content. Very odd. [Reported](https://github.com/libretro/picodrive/issues/36) by way of a shared report with picodrive.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * picodrive: Same as genesis_plus_gx. Perhaps SRAM size is only determined a few frames in or similar? [Reported](https://github.com/libretro/picodrive/issues/36).
@@ -69,7 +70,6 @@ These are cores that didn't work for me regardless of netplay.
 
 ## Untested
 
-* fbalpha2012
 * lutro
 * mednafen_pcfx
 * mednafen_supergrafx
