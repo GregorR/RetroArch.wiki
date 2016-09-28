@@ -11,7 +11,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_performance
 * fceumm
 * gambatte
-* mame¹
+* mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
 * mame2003¹
 * mame2014¹
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
