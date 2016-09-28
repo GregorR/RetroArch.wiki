@@ -42,7 +42,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 
 ## Nonworking
 
-* 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useuless state.
+* 4do: Savestating inconsistent. Occasionally segfaults, often leaves the core in a useless state.
 * fbalpha2012: Client segfaults upon trying to load state. [Reported](https://github.com/libretro/fbalpha/issues/92).
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds.
