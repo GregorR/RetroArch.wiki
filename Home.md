@@ -16,6 +16,9 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 
+## Done
+* Netplay menu and support for launching Netplay on an existing session.
+
 ## Todo
 
 * Infinite testing, of course!
@@ -28,7 +31,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
  * States are generally quirky in some way and shouldn't be leaned on too heavily.
 * The host fails to start netplay with strange frequency. I'm not sure why.
 * Compression of savestates when sent over the network.
-* Support for launching Netplay on an existing session. This is half-done for the host side (if you start hosting the client can join any time), but not touched for the client side. Most of the changes are in the menu. If somebody who isn't me is willing to do the menu changes, I'll do the netplay changes, just contact me.
+* Duplicate netplay configuration values from settings menu into netplay menu.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
 * Probably not: UDP as redundancy for TCP: Still send input over TCP, but send it over UDP as well, and use the UDP data whenever possible. That gets the speed of UDP with the reliability of TCP. Please see the UDP note below.
