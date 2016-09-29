@@ -15,8 +15,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Frame CRCing as a last resort for sync. Configurable by netplay_check_frames or the --check-frames option.
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
-
-## Done
 * Netplay menu and support for launching Netplay on an existing session.
 
 ## Todo
