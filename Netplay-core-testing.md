@@ -49,7 +49,7 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
 * prosystem: Core reports that savestates work, but they don't. If the core reported nonworking savestsates, netplay works (with delay_frames=0). [Reported](https://github.com/libretro/prosystem-libretro/pull/15).
-* handy: Savestates don't work reliably. If they were disabled outright, ironically, it would work (in delay_frames=0 mode)
+* handy: Savestates are session-specific. Awaiting quirks API to fix.
 * mednafen_psx: Savestate size changes. Works if I force the savestate size to something big enough for all plausible savestates. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/94).
 * mupen64plus: Core requires initialization time before savestates work. Awaiting quirks API to fix.
 * yabause: Savestates are session-specific. Awaiting quirks API to fix.
