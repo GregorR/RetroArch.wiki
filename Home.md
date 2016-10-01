@@ -17,16 +17,13 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 * Netplay menu and support for launching Netplay on an existing session.
 
+## Done
+
+* Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network. [PR](https://github.com/libretro/RetroArch/pull/3700)
+
 ## Todo
 
 * Infinite testing, of course!
-* Savestate "quirks" API. If netplay (and rewind) could know how quirky a particular core's savestates are, it could adapt. The particular quirks that must be tracked are:
- * States don't work "early" in execution.
- * States are per-session and cannot be transmitted over network or saved to disk.
- * States are architecture-dependent.
- * States are incomplete, and will only work in temporally-local situations.
- * Either loading or saving of states is supported but not the reverse.
- * States are generally quirky in some way and shouldn't be leaned on too heavily.
 * The host fails to start netplay with strange frequency. I'm not sure why.
 * Compression of savestates when sent over the network.
 * Duplicate netplay configuration values from settings menu into netplay menu.
