@@ -1,7 +1,5 @@
 Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
 
-I have _not_ tested which cores are broken in inter-architecture play. All tests are x86_64-to-x86_64.
-
 ## Working
 
 * bnes
@@ -11,9 +9,9 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * bsnes_mercury_balanced
 * bsnes_mercury_performance
 * bsnes_performance
-* fceumm
+* fceumm²
 * gambatte
-* genesis_plus_gx
+* genesis_plus_gx²
 * gpsp
 * mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
 * mame2003¹
@@ -21,26 +19,28 @@ I have _not_ tested which cores are broken in inter-architecture play. All tests
 * mame2014¹
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
-* mednafen_pce_fast
+* mednafen_pce_fast²
 * mednafen_snes
-* mednafen_vb
+* mednafen_vb²
 * meteor
 * mgba
 * nestopia
-* picodrive
+* picodrive²
 * quicknes
 * snes9x
-* snes9x2002
-* snes9x2005
-* snes9x2010
+* snes9x2002²
+* snes9x2005²
+* snes9x2010²
 * stella¹
-* tgbdual
-* vbam
-* vba_next
+* tgbdual²
+* vbam²
+* vba_next²
 * vecx
 * virtualjaguar¹
 
 ¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
+
+² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
 
 ## Nonworking
 
