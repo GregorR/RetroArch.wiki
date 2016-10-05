@@ -1,4 +1,4 @@
-Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
+Find here some info on the cores I've tested. In every case I've used delay frames: My new Netplay does not break with any delay frames value unless the core's savestates are broken. I've tested for nondeterminism in only limited cases. For cores marked working that only have one input (e.g. handhelds), naturally the second player can't DO anything, but the ability to flip players makes this still a useful test. This should all be integrated into the RetroArch wiki when a RetroArch release with my new Netplay implementation has been made public.
 
 ## Working
 
@@ -24,13 +24,13 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mednafen_vb²
 * meteor
 * mgba
-* nestopia
+* nestopia³
 * picodrive²
 * quicknes
-* snes9x
-* snes9x2002²
-* snes9x2005²
-* snes9x2010²
+* snes9x³
+* snes9x2002²³
+* snes9x2005²³
+* snes9x2010²³
 * stella¹
 * tgbdual²
 * vbam²
@@ -41,6 +41,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
 
 ² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
+
+³ Core is nondeterministic, thus check_frames is mandatory.
 
 ## Nonworking
 
