@@ -79,15 +79,9 @@ These are cores that didn't work for me regardless of netplay.
 
 ## Untested
 
-* 2048
-* 3dengine
-* dinothawr
-* lutro
 * mednafen_pcfx
 * mednafen_supergrafx
 * mednafen_wswan
-* nxengine
 * o2em
 * prboom
-* stonesoup
 * tyrquake
