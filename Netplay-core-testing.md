@@ -28,9 +28,9 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * picodrive²
 * quicknes
 * snes9x³
-* snes9x2002²³
-* snes9x2005²³
-* snes9x2010²³
+* snes9x2002² ³
+* snes9x2005² ³
+* snes9x2010² ³
 * stella¹
 * tgbdual²
 * vbam²
