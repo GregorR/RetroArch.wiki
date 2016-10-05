@@ -25,6 +25,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 
 * Infinite testing, of course!
 * Message when receiving a connection (we only give one for outgoing connections right now...)
+* check_frames failing during a stall causes the fix state to be sent out of order, and thus a disconnect.
 * Compression of savestates when sent over the network.
 * Duplicate netplay configuration values from settings menu into netplay menu.
 * Future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
