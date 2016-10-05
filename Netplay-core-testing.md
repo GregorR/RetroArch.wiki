@@ -42,7 +42,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
 
-³ Core is nondeterministic, thus check_frames is mandatory.
+³ Core is nondeterministic when frequently loading states, thus check_frames is mandatory.
 
 ⁴ Core is nondeterministic but also incompatible with check_frames. Will probably work on a reliable network, but not otherwise.
 
