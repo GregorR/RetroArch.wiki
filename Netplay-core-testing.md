@@ -2,7 +2,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Working
 
-* bnes
+* bnes⁴
 * bsnes_accuracy
 * bsnes_balanced
 * bsnes_mercury_accuracy
@@ -43,6 +43,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
 
 ³ Core is nondeterministic, thus check_frames is mandatory.
+
+⁴ Core is nondeterministic but also incompatible with check_frames. Will probably work on a reliable network, but not otherwise.
 
 ## Nonworking
 
