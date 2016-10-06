@@ -16,18 +16,14 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 * Netplay menu and support for launching Netplay on an existing session.
-
-## Done
-
-* Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network. [PR](https://github.com/libretro/RetroArch/pull/3700)
+* Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network.
 
 ## Todo
 
 * Infinite testing, of course!
-* Message when receiving a connection (we only give one for outgoing connections right now...)
-* check_frames failing during a stall causes the fix state to be sent out of order, and thus a disconnect.
+* Update all quirky cores to identify their quirkiness.
 * Compression of savestates when sent over the network.
-* Duplicate netplay configuration values from settings menu into netplay menu.
+* Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
 * Future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
