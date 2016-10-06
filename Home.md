@@ -11,7 +11,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * General bugfixes to make Netplay bulletproof.
 * Remote pausing.
 * Stalling without rerunning frames. Netplay is now one of the many reasons the frontend may pause.
-* Support for loading state over Netplay. Similarly to remote pausing, because the frontend changes were iffy, they're in netplay-new-features-iffy.
+* Support for loading state over Netplay.
 * Frame CRCing as a last resort for sync. Configurable by netplay_check_frames or the --check-frames option.
 * Deterministic player flipping.
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
