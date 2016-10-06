@@ -21,6 +21,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 ## Todo
 
 * Infinite testing, of course!
+* Netplay menu "disconnect" should also be "disable"
 * Update all quirky cores to identify their quirkiness.
 * Compression of savestates when sent over the network.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
