@@ -26,6 +26,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mgba
 * nestopia³
 * picodrive²
+* prosystem¹
 * quicknes
 * snes9x³
 * snes9x2002² ³
@@ -52,7 +53,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * fbalpha2012: Savestates are session-specific. Awaiting quirks API to fix. [Reported](https://github.com/libretro/fbalpha/issues/76) but the response seems to be "we don't know how to fix this".
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
-* prosystem: Core is heavily nondeterministic.
 * handy: Savestates are session-specific. Awaiting quirks API to fix.
 * mednafen_psx: Savestate size changes. Works if I force the savestate size to something big enough for all plausible savestates. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/94).
 * mupen64plus: Core requires initialization time before savestates work. Awaiting quirks API to fix.
