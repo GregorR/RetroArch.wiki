@@ -2,6 +2,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Working
 
+* 4do⁵
 * bnes⁴
 * bsnes_accuracy
 * bsnes_balanced
@@ -21,10 +22,12 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp
 * mednafen_pce_fast²
+* mednafen_psx
 * mednafen_snes
 * mednafen_vb²
 * meteor
 * mgba
+* mupen64plus
 * nestopia³
 * picodrive²
 * prosystem¹
@@ -53,12 +56,9 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Nonworking
 
-* 4do: Savestates are session-specific. Awaiting quirks API to fix.
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
 * handy: Savestates are session-specific. Awaiting quirks API to fix.
-* mednafen_psx: Savestate size changes. Works if I force the savestate size to something big enough for all plausible savestates. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/94).
-* mupen64plus: Core requires initialization time before savestates work. Awaiting quirks API to fix.
 
 Nonworking because of non-retropad input:
 * 81
