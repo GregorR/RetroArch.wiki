@@ -39,6 +39,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * vba_next²
 * vecx
 * virtualjaguar¹
+* yabause⁵
 
 ¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
 
@@ -58,7 +59,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * handy: Savestates are session-specific. Awaiting quirks API to fix.
 * mednafen_psx: Savestate size changes. Works if I force the savestate size to something big enough for all plausible savestates. [Reported](https://github.com/libretro/beetle-psx-libretro/issues/94).
 * mupen64plus: Core requires initialization time before savestates work. Awaiting quirks API to fix.
-* yabause: Savestates are session-specific. Awaiting quirks API to fix.
 
 Nonworking because of non-retropad input:
 * 81
