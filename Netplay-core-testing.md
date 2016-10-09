@@ -9,6 +9,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_mercury_balanced
 * bsnes_mercury_performance
 * bsnes_performance
+* fbalpha⁵
 * fceumm²
 * gambatte
 * genesis_plus_gx²
@@ -47,10 +48,11 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ⁴ Core is nondeterministic but also incompatible with check_frames. Will probably work on a reliable network, but not otherwise.
 
+⁵ Core has quirks which prevent saving and loading states from working while using it.
+
 ## Nonworking
 
 * 4do: Savestates are session-specific. Awaiting quirks API to fix.
-* fbalpha2012: Savestates are session-specific. Awaiting quirks API to fix. [Reported](https://github.com/libretro/fbalpha/issues/76) but the response seems to be "we don't know how to fix this".
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
 * handy: Savestates are session-specific. Awaiting quirks API to fix.
