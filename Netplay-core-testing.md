@@ -15,6 +15,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * gambatte
 * genesis_plus_gx²
 * gpsp
+* handy⁵
 * mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
 * mame2003¹
 * mame2010¹
@@ -58,7 +59,6 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 * gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
 * ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
-* handy: Savestates are session-specific. Awaiting quirks API to fix.
 
 Nonworking because of non-retropad input:
 * 81
