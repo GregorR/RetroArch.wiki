@@ -17,13 +17,15 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Fixed spectator mode. In addition, it's now far more similar to net (normal) mode than it was before.
 * Netplay menu and support for launching Netplay on an existing session.
 * Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network.
+* Update all quirky cores to identify their quirkiness.
+
+## Done and PR'd
+* Netplay menu "disconnect" should also be "disable"
+* Compression of savestates when sent over the network.
 
 ## Todo
 
 * Infinite testing, of course!
-* Netplay menu "disconnect" should also be "disable"
-* Update all quirky cores to identify their quirkiness.
-* Compression of savestates when sent over the network.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
 * Future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
