@@ -33,7 +33,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * picodrive²
 * prosystem¹
 * quicknes
-* snes9x³
+* snes9x (³ [Fixed](https://github.com/libretro/snes9x/pull/26))
 * snes9x2002² ³
 * snes9x2005² ³
 * snes9x2010² ³
