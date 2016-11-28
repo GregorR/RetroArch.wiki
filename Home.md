@@ -18,9 +18,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Netplay menu and support for launching Netplay on an existing session.
 * Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network.
 * Update all quirky cores to identify their quirkiness.
-
-## Done and PR'd
-* Netplay menu "disconnect" should also be "disable"
 * Compression of savestates when sent over the network.
 
 ## Todo
