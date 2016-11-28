@@ -34,8 +34,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * prosystem¹
 * quicknes
 * snes9x (³ [Fixed](https://github.com/libretro/snes9x/pull/27))
-* snes9x2002² ³
-* snes9x2005² ³
+* snes9x2002²
+* snes9x2005²
 * snes9x2010² (³ [Fixed](https://github.com/libretro/snes9x2010/pull/88))
 * stella¹
 * tgbdual²
