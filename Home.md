@@ -20,9 +20,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Update all quirky cores to identify their quirkiness.
 * Compression of savestates when sent over the network.
 * IPv6 fixes
-
-## Done and PR'd
-
 * NAT traversal (UPnP)
 
 ## Todo
