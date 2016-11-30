@@ -19,6 +19,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Savestate "quirks" API. Allows cores to describe the quirkiness of their serialization code so that frontend features can adapt. Particularly useful since many cores have session-specific savestates that cannot be transferred over the network.
 * Update all quirky cores to identify their quirkiness.
 * Compression of savestates when sent over the network.
+* IPv6 fixes
 
 ## Done and PR'd
 
@@ -27,7 +28,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 ## Todo
 
 * Infinite testing, of course!
-* IPv6 fixes?
 * LAN scanning client side (menu)
 * Password-protected serving
 * Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely
