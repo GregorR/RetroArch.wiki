@@ -20,9 +20,18 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Update all quirky cores to identify their quirkiness.
 * Compression of savestates when sent over the network.
 
+## Done and PR'd
+
+* NAT traversal (UPnP)
+
 ## Todo
 
 * Infinite testing, of course!
+* IPv6 fixes?
+* LAN scanning client side (menu)
+* Password-protected serving
+* Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely
+* Public matchmaking server
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
 * Future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
