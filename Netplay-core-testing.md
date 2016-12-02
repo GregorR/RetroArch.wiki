@@ -16,7 +16,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * genesis_plus_gx²
 * gpsp
 * handy⁵
-* mame¹: The mame cores work but have truly bizarre behavior regarding startup. If you start the client while the server is still on the mame warning screen, it seems to work.
+* mame¹
 * mame2003¹
 * mame2010¹
 * mame2014¹
