@@ -76,8 +76,6 @@ These are cores that didn't work for me regardless of netplay.
 
 * bsnes_cplusplus98
 * mednafen_lynx
-* pcsx1
-* pcsx_rearmed
 
 ## Untested
 
@@ -85,5 +83,7 @@ These are cores that didn't work for me regardless of netplay.
 * mednafen_supergrafx
 * mednafen_wswan
 * o2em
+* pcsx1
+* pcsx_rearmed
 * prboom
 * tyrquake
