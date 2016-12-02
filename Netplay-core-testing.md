@@ -2,48 +2,48 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Working
 
-* 4do⁵
-* bnes⁴
-* bsnes_accuracy
-* bsnes_balanced
-* bsnes_mercury_accuracy
-* bsnes_mercury_balanced
-* bsnes_mercury_performance
-* bsnes_performance
-* fbalpha⁵
-* fceumm²
-* gambatte
-* genesis_plus_gx²
-* gpsp
-* handy⁵
-* mame¹
-* mame2003¹
-* mame2010¹
-* mame2014¹
-* mednafen_gba: Core barely functions as a GBA emulator, but does keep in sync.
-* mednafen_ngp
-* mednafen_pce_fast²
-* mednafen_psx
-* mednafen_snes
-* mednafen_vb²
-* meteor
-* mgba
-* mupen64plus
-* nestopia³
-* picodrive²
-* prosystem¹
-* quicknes
-* snes9x (³ [Fixed](https://github.com/libretro/snes9x/pull/27))
-* snes9x2002²
-* snes9x2005²
-* snes9x2010² (³ [Fixed](https://github.com/libretro/snes9x2010/pull/88))
-* stella¹
-* tgbdual²
-* vbam²
-* vba_next²
-* vecx
-* virtualjaguar¹
-* yabause⁵
+* 4do⁵ (3DO)
+* bnes⁴ (NES)
+* bsnes_accuracy (SNES)
+* bsnes_balanced (SNES)
+* bsnes_mercury_accuracy (SNES)
+* bsnes_mercury_balanced (SNES)
+* bsnes_mercury_performance (SNES)
+* bsnes_performance (SNES)
+* fbalpha⁵ (Arcade)
+* fceumm² (NES)
+* gambatte (Game Boy)
+* genesis_plus_gx² (Genesis/Mega Drive, Master System)
+* gpsp (Game Boy Advance)
+* handy⁵ (Lynx)
+* mame¹ (Arcade)
+* mame2003¹ (Arcade)
+* mame2010¹ (Arcade)
+* mame2014¹ (Arcade)
+* mednafen_gba (Game Boy Advance): Core barely functions as a GBA emulator, but does keep in sync.
+* mednafen_ngp (Neo Geo Pocket (Color))
+* mednafen_pce_fast² (TurboGrafx-16/PC Engine)
+* mednafen_psx (PlayStation)
+* mednafen_snes (SNES)
+* mednafen_vb² (VirtualBoy)
+* meteor (Game Boy Advance)
+* mgba (Game Boy Advance)
+* mupen64plus (Nintendo 64)
+* nestopia³ (NES)
+* picodrive² (Genesis/Mega Drive, Master System)
+* prosystem¹ (Atari 7800)
+* quicknes (NES)
+* snes9x (³ [Fixed](https://github.com/libretro/snes9x/pull/27)) (SNES)
+* snes9x2002² (SNES)
+* snes9x2005² (SNES)
+* snes9x2010² (³ [Fixed](https://github.com/libretro/snes9x2010/pull/88)) (SNES)
+* stella¹ (Atari 2600)
+* tgbdual² (Game Boy)
+* vbam² (Game Boy Advance)
+* vba_next² (Game Boy Advance)
+* vecx (Vectrex)
+* virtualjaguar¹ (Jaguar)
+* yabause⁵ (Saturn)
 
 ¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
 
