@@ -21,11 +21,11 @@ This is a fork of RetroArch intended to fix and improve its Netplay. See also my
 * Compression of savestates when sent over the network.
 * IPv6 fixes
 * NAT traversal (UPnP)
+* LAN scanning for netplay hosts
 
 ## Todo
 
 * Infinite testing, of course!
-* LAN scanning client side (menu)
 * Password-protected serving
 * Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely
 * Merge spectator mode into net mode
