@@ -1,4 +1,4 @@
-This is a fork of RetroArch intended to fix and improve its Netplay. See also my [info on which cores are tested](https://github.com/GregorR/RetroArch/wiki/Netplay-core-testing).
+This is a fork of RetroArch intended to fix and improve its Netplay. The crucial fixes have all been merged upstream. See also my [info on which cores are tested](https://github.com/GregorR/RetroArch/wiki/Netplay-core-testing).
 
 ## Done and merged upstream
 
