@@ -23,13 +23,18 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * NAT traversal (UPnP)
 * LAN scanning for netplay hosts
 
+## Done
+
+(To be PR'd in a later release)
+
+* Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely.
+
 ## Todo
 
 * Infinite testing, of course!
-* Password-protected serving
-* Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely
-* Merge spectator mode into net mode
-* Public matchmaking server
+* Password-protected serving.
+* Merge spectator mode into net mode.
+* Public matchmaking server.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
 * Future: >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
 * Super-future: Netplay input support for devices other than the simple retropad.
