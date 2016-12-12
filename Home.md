@@ -41,7 +41,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
 
-== Suggestions
+## Suggestions
 
 * Chat
 * Spectators to a normal netplay game.
