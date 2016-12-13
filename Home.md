@@ -28,7 +28,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 (To be PR'd in a later release)
 
 * Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely.
-* >2 player netplay. Not as difficult as it seems, just need an array of buffers, frames and replay.
+* >2 player netplay.
 * Merge spectator mode into net mode.
 
 ## Todo
