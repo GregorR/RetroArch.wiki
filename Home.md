@@ -50,6 +50,5 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 ## Suggestions
 
 * Chat
-* Spectators to a normal netplay game.
 * Proto-matchmaking: Advertisement server.
 * Latency reporting ala tab menu in multiplayer games.
