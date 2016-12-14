@@ -53,3 +53,4 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * Chat
 * Proto-matchmaking: Advertisement server.
 * Latency reporting ala tab menu in multiplayer games.
+* Faster netplay with delay_frames=0 by introducing input latency.
