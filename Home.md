@@ -35,11 +35,8 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 
 * Infinite testing, of course!
 * Bugfixes:
-  * Sometimes a player joins and everybody ignores their input :(
-  * Stalling per connection instead of per whole netplay
   * Prevent changing pad devices while netplay peers are connected, maybe warn if nobody's actually polling a particular player.
   * Loading of savestates in multi-client situations. Probably the right solution is to load it, then have the server send the next frame to everyone to force sync.
-  * Disconnection is very screwy right now, particularly for the client.
   * intl-ify the various new strings.
   * Spectate mode "catch-up" when falling behind
 * Password-protected serving.
