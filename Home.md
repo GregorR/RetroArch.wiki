@@ -39,7 +39,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Loading of savestates in multi-client situations. Probably the right solution is to load it, then have the server send the next frame to everyone to force sync.
   * intl-ify the various new strings.
   * Spectate mode "catch-up" when falling behind.
-  * Full-privilege vs. spectate-only password.
+  * Inform clients when their request to play has been refused.
 * Password-protected serving.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
