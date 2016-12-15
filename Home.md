@@ -30,6 +30,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely.
 * >2 player netplay.
 * Merge spectator mode into net mode.
+* Password-protected serving.
 
 ## Todo
 
@@ -40,7 +41,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * intl-ify the various new strings.
   * Spectate mode "catch-up" when falling behind.
   * Inform clients when their request to play has been refused.
-* Password-protected serving.
+  * Allow password to be deleted in menu.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
