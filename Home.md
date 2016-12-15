@@ -37,13 +37,11 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * Infinite testing, of course!
 * Bugfixes:
   * Prevent changing pad devices while netplay peers are connected.
-  * intl-ify the various new strings.
-  * Spectate mode "catch-up" when falling behind.
+  * intl-ify the various new strings, and make the disconnection message more useful.
   * Inform clients when their request to play has been refused.
   * Allow password to be deleted in menu.
   * The detection of broken frame CRCing is probably broken right now.
   * Compression negotiation with multiple clients.
-  * Detect and compensate for running slow (i.e., having too much future data)
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
