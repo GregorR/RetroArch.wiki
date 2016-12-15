@@ -39,7 +39,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Prevent changing pad devices while netplay peers are connected.
   * intl-ify the various new strings, and make the disconnection message more useful.
   * Allow password to be deleted in menu.
-  * The detection of broken frame CRCing is probably broken right now.
   * Compression negotiation with multiple clients.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
