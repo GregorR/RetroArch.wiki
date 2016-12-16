@@ -39,6 +39,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Prevent changing pad devices while netplay peers are connected.
   * Allow password to be deleted in menu.
   * Compression negotiation with multiple clients.
+  * Initial connection can cause disconnection when players have low delay_frames.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
