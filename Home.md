@@ -40,6 +40,11 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Allow password to be deleted in menu.
   * Compression negotiation with multiple clients.
   * Initial connection can cause disconnection when players have low delay_frames.
+* New alternative to delay_frames:
+  * Keep running (window-based) average of frame runtimes to guess how many frames per second you're capable of rewinding.
+  * Always buffer for a max of 60 frames.
+  * Stall if you're ahead by half a real frame worth of replay frames (i.e., if it would take you a half a frame worth of time to replay new data)
+  * Let catch-up detection (already present) keep things generally in sync.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
 * Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
