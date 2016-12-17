@@ -47,7 +47,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Initial connection can cause disconnection when players have low delay_frames.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
-* Future: Auto-expanding replay buffer based on latency. Problems relate to limits, when to contract, how to determine if we don't have enough CPU time to handle it, etc.
 * Super-future: Netplay input support for devices other than the simple retropad.
 * Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
 * Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
