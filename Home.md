@@ -42,6 +42,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * Infinite testing, of course!
 * Bugfixes:
   * Prevent changing pad devices while netplay peers are connected.
+* If netplay host is unset, pop up a dialog to request it when the netplay "connect to host" button is pressed.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
 * Super-future: Netplay input support for devices other than the simple retropad.
