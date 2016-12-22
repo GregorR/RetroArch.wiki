@@ -22,11 +22,6 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 * IPv6 fixes
 * NAT traversal (UPnP)
 * LAN scanning for netplay hosts
-
-## Done
-
-(To be PR'd in a later release)
-
 * Better (non-blocking) initial connection, to allow the serving port to be left listening indefinitely.
 * >2 player netplay.
 * Merge spectator mode into net mode.
