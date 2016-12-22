@@ -35,8 +35,8 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
 ## Todo
 
 * Infinite testing, of course!
-* Bugfixes:
-  * Prevent changing pad devices while netplay peers are connected.
+* Prevent changing pad devices while netplay peers are connected.
+* Remove conventional stalling. So long as all parties catch up, stalling helps no one. This will require server intelligence to do /demanded/ stalling for when one player is ahead and another is behind.
 * If netplay host is unset, pop up a dialog to request it when the netplay "connect to host" button is pressed.
 * Server admin menu for kicking/demoting users etc.
 * Public matchmaking server.
