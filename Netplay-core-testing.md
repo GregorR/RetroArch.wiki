@@ -45,7 +45,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * virtualjaguar¹ (Jaguar)
 * yabause⁵ (Saturn)
 
-¹ Does not support savestates, and thus forces delay_frames=0, which will only work well on very fast networks.
+¹ Does not support savestates, and thus forces stateless_mode=true, which will only work well on very fast networks.
 
 ² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
 
