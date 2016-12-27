@@ -57,33 +57,33 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Nonworking
 
-* gw: Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
-* ppsspp: Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
+* gw (Game&Watch): Core is very nondeterministic. One "frame" of behavior seems to really be one unknowable period of time worth of behavior.
+* ppsspp (PSP): Appears to have a memory leak in its savestate function. Connect netplay to watch your memory get chewed to shreds. [Reported](https://github.com/libretro/libretro-ppsspp/issues/86).
 
 Nonworking because of non-retropad input:
-* 81
-* bluemsx
-* desmume
-* dosbox
-* fmsx
-* fuse
-* hatari
-* scummvm
+* 81 (Sinclair)
+* bluemsx (MSX)
+* desmume (Nintendo DS)
+* dosbox (PC)
+* fmsx (MSX)
+* fuse (ZX Spectrum)
+* hatari (Atari ST)
+* scummvm (Adventure games)
 
 ## Untestable
 
 These are cores that didn't work for me regardless of netplay.
 
-* bsnes_cplusplus98
-* mednafen_lynx
+* bsnes_cplusplus98 (SNES)
+* mednafen_lynx (Lynx)
 
 ## Untested
 
-* mednafen_pcfx
-* mednafen_supergrafx
-* mednafen_wswan
-* o2em
-* pcsx1
-* pcsx_rearmed
-* prboom
-* tyrquake
+* mednafen_pcfx (NEC PC-FX)
+* mednafen_supergrafx (PC Engine)
+* mednafen_wswan (Wonder Swan)
+* o2em (Odyssey 2)
+* pcsx1 (PlayStation)
+* pcsx_rearmed (PlayStation)
+* prboom (Doom)
+* tyrquake (Quake)
