@@ -3,7 +3,7 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 ## Working
 
 * 4do⁵ (3DO)
-* bnes⁴ (NES)
+* bnes² (NES)
 * bsnes_accuracy (SNES)
 * bsnes_balanced (SNES)
 * bsnes_mercury_accuracy (SNES)
@@ -11,9 +11,9 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * bsnes_mercury_performance (SNES)
 * bsnes_performance (SNES)
 * fbalpha⁵ (Arcade)
-* fceumm² (NES)
+* fceumm⁴ (NES)
 * gambatte (Game Boy)
-* genesis_plus_gx² (Genesis/Mega Drive, Master System)
+* genesis_plus_gx⁴ (Genesis/Mega Drive, Master System)
 * gpsp (Game Boy Advance)
 * handy⁵ (Lynx)
 * mame¹ (Arcade)
@@ -22,38 +22,38 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 * mame2014¹ (Arcade)
 * mednafen_gba (Game Boy Advance): Core barely functions as a GBA emulator, but does keep in sync.
 * mednafen_ngp (Neo Geo Pocket (Color))
-* mednafen_pce_fast² (TurboGrafx-16/PC Engine)
+* mednafen_pce_fast⁴ (TurboGrafx-16/PC Engine)
 * mednafen_psx (PlayStation)
 * mednafen_snes (SNES)
-* mednafen_vb² (VirtualBoy)
+* mednafen_vb⁴ (VirtualBoy)
 * meteor (Game Boy Advance)
 * mgba (Game Boy Advance)
 * mupen64plus (Nintendo 64)
 * nestopia³ (NES)
-* picodrive² (Genesis/Mega Drive, Master System)
+* picodrive⁴ (Genesis/Mega Drive, Master System)
 * prosystem¹ (Atari 7800)
 * quicknes (NES)
 * snes9x (³ [Fixed](https://github.com/libretro/snes9x/pull/27)) (SNES)
-* snes9x2002² (SNES)
-* snes9x2005² (SNES)
-* snes9x2010² (³ [Fixed](https://github.com/libretro/snes9x2010/pull/88)) (SNES)
+* snes9x2002⁴ (SNES)
+* snes9x2005⁴ (SNES)
+* snes9x2010⁴ (³ [Fixed](https://github.com/libretro/snes9x2010/pull/88)) (SNES)
 * stella¹ (Atari 2600)
-* tgbdual² (Game Boy)
-* vbam² (Game Boy Advance)
-* vba_next² (Game Boy Advance)
+* tgbdual⁴ (Game Boy)
+* vbam⁴ (Game Boy Advance)
+* vba_next⁴ (Game Boy Advance)
 * vecx (Vectrex)
 * virtualjaguar¹ (Jaguar)
 * yabause⁵ (Saturn)
 
 ¹ Does not support savestates, and thus forces stateless_mode=true, which will only work well on very fast networks.
 
-² Savestates are architecture-specific, so will not work in some inter-architecture circumstances.
+² Core is nondeterministic and incompatible with check_frames. Will possibly work with stateless_mode=true, but not otherwise.
 
 ³ Core is nondeterministic when frequently loading states, thus check_frames is mandatory and it would be wise for the host to use delay_frames=0.
 
-⁴ Core is nondeterministic but also incompatible with check_frames. Will probably work on a reliable network, but not otherwise.
+⁴ Savestates are architecture-specific, so netplay will not work in some inter-architecture circumstances.
 
-⁵ Core has quirks which prevent saving and loading states from working while using it.
+⁵ Core has savestate quirks which prevent states from being transferred across the network (and thus prevent explicitly loading states), but still allows netplay.
 
 ## Nonworking
 
