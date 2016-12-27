@@ -2,6 +2,8 @@ Find here some info on the cores I've tested. In every case I've used delay fram
 
 ## Working
 
+(Note: These cores are working with netplay, but some have caveats. ¹, ² and ³ are major caveats and these cores probably shouldn't be used, while ⁴ and ⁵ are minor caveats.)
+
 * 4do⁵ (3DO)
 * bnes² (NES)
 * bsnes_accuracy (SNES)
