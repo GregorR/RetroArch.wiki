@@ -31,7 +31,7 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Always buffer for a max of 60 frames (i.e., what was once delay_frames is now fixed at 60).
   * Stall if you're ahead by three real frames worth of replay frames (i.e., if it would be a significant stall to rewind for new data)
   * Let catch-up detection keep things generally in sync.
-* Remove conventional stalling. So long as all parties catch up, stalling helps no one. This will require server intelligence to do /demanded/ stalling for when one player is ahead and another is behind.
+* Remove conventional stalling. So long as all parties catch up, stalling helps no one. The server now demands stalling when one player is ahead and another is behind.
 * If netplay host is unset, pop up a dialog to request it when the netplay "connect to host" button is pressed.
 
 ## Todo
