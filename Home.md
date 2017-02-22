@@ -1,5 +1,15 @@
 This is a fork of RetroArch intended to fix and improve its Netplay. The crucial fixes have all been merged upstream. See also my [info on which cores are tested](https://github.com/GregorR/RetroArch/wiki/Netplay-core-testing).
 
+## Todo
+
+* Infinite testing, of course!
+* Prevent changing pad devices while netplay peers are connected.
+* Server admin menu for kicking/demoting users etc.
+* Netplay input support for devices other than the simple retropad.
+* Other netplay modes: Master/slave mode, in which the client only acts on its own input when the server says so; and streaming mode, which is master/slave mode but with video/audio streaming instead of the actual core.
+* Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
+* Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds. Certainly necessary for e.g. keyboards.
+
 ## Done and merged upstream
 
 * Removed the "here there be dragons" sign that prevented anyone else from looking at this code.
@@ -33,16 +43,9 @@ This is a fork of RetroArch intended to fix and improve its Netplay. The crucial
   * Let catch-up detection keep things generally in sync.
 * Remove conventional stalling. So long as all parties catch up, stalling helps no one. The server now demands stalling when one player is ahead and another is behind.
 * If netplay host is unset, pop up a dialog to request it when the netplay "connect to host" button is pressed.
-
-## Todo
-
-* Infinite testing, of course!
-* Prevent changing pad devices while netplay peers are connected.
-* Server admin menu for kicking/demoting users etc.
-* Public matchmaking server.
-* Super-future: Netplay input support for devices other than the simple retropad.
-* Maybe: Rewindless mode. This is strictly-wrong Netplay, but with frame CRCing, can work fine. If one disabled both rewinds and frame CRCing, one would be left with ZSNES-style netplay (no attempt at sync)
-* Maybe: Support for input grappling (two players controlling the same input device). Useful for e.g. handhelds.
+* Optional input latency to counter network latency.
+* Public matchmaking server (not written by me).
+* Netplay-based recording/replay.
 
 ## Suggestions
 
